@@ -1,0 +1,28 @@
+# Project-wide defaults. config/pilot.yaml overrides these for the pilot run
+# described in the study plan. Scripts load both via
+# trustworthy_grn.config.load_config(), with pilot values taking precedence.
+
+paths:
+  data_raw: "data/raw"
+  data_interim: "data/interim"
+  data_processed: "data/processed"
+  data_external: "data/external"
+  data_manifests: "data/manifests"
+  results: "results"
+  tables: "tables"
+  figures: "figures"
+  reports: "reports"
+  logs: "logs"
+
+dataset:
+  name: "kang_2018"
+  geo_accession: "GSE96583"
+  raw_filename: "kang_2018_original.h5ad"
+  processed_filename: "kang_2018_processed.h5ad"
+
+qc:
+  min_genes_per_cell: 200
+  min_cells_per_gene: 3
+  max_pct_mito: 20.0
+
+random_seed: 493

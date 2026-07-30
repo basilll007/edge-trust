@@ -1,0 +1,251 @@
+2026-07-30 12:59:36 | INFO    | 06_pilot_stability | === START 06_pilot_stability ===
+2026-07-30 12:59:36 | INFO    | 06_pilot_stability | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 12:59:36 | INFO    | 06_pilot_stability | Log file: logs\20260730T125936_06_pilot_stability.log
+2026-07-30 12:59:36 | INFO    | trustworthy_grn.metadata | Metadata audit: donor_col=replicate condition_col=None celltype_col=cluster batch_col=None
+2026-07-30 12:59:37 | INFO    | distributed.http.proxy | To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-07-30 12:59:37 | INFO    | distributed.scheduler | State start
+2026-07-30 12:59:37 | INFO    | distributed.scheduler |   Scheduler at:     tcp://127.0.0.1:64266
+2026-07-30 12:59:37 | INFO    | distributed.scheduler |   dashboard at:  http://127.0.0.1:8787/status
+2026-07-30 12:59:37 | INFO    | distributed.scheduler | Registering Worker plugin shuffle
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64269'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64279'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64291'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64277'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64289'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64273'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64281'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64285'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64271'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64283'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64275'
+2026-07-30 12:59:38 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:64287'
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61906 name: 5
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61906
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61915
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61911 name: 8
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61911
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61927
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61916 name: 9
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61916
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61929
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61925 name: 4
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61925
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61932
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61930 name: 7
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61930
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61936
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61933 name: 6
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61933
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61941
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61934 name: 3
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61934
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61945
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61937 name: 1
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61937
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61947
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61938 name: 10
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61938
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61949
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61939 name: 2
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61939
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61952
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61950 name: 0
+2026-07-30 12:59:43 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61950
+2026-07-30 12:59:43 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61954
+2026-07-30 12:59:44 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:61955 name: 11
+2026-07-30 12:59:44 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:61955
+2026-07-30 12:59:44 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61957
+2026-07-30 12:59:44 | INFO    | distributed.scheduler | Receive client connection: Client-71d9acb4-8c40-11f1-af30-b882f2f75c10
+2026-07-30 12:59:44 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:61958
+2026-07-30 12:59:44 | INFO    | trustworthy_grn.grn | Started local Dask cluster: http://127.0.0.1:8787/status
+2026-07-30 12:59:44 | INFO    | 06_pilot_stability | Run already exists, skipping compute: F:\edge-trust\trustworthy_grn\results\stability\algorithmic\run_seed493.parquet
+2026-07-30 12:59:44 | INFO    | 06_pilot_stability | Run already exists, skipping compute: F:\edge-trust\trustworthy_grn\results\stability\algorithmic\run_seed494.parquet
+2026-07-30 12:59:44 | INFO    | 06_pilot_stability | Run already exists, skipping compute: F:\edge-trust\trustworthy_grn\results\stability\algorithmic\run_seed495.parquet
+2026-07-30 12:59:44 | INFO    | 06_pilot_stability | Run already exists, skipping compute: F:\edge-trust\trustworthy_grn\results\stability\algorithmic\run_seed496.parquet
+2026-07-30 12:59:44 | INFO    | 06_pilot_stability | Run already exists, skipping compute: F:\edge-trust\trustworthy_grn\results\stability\algorithmic\run_seed497.parquet
+2026-07-30 13:03:04 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=148966, n_edges_after_selfloop_removal=148966, runtime_seconds=197.3193747997284, seed=493, n_workers=12)
+2026-07-30 13:03:04 | INFO    | 06_pilot_stability | loo_hold_patient_107: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=148966, n_edges_after_selfloop_removal=148966, runtime_seconds=197.3193747997284, seed=493, n_workers=12) (199.6s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\loo_hold_patient_107.parquet
+2026-07-30 13:03:04 | INFO    | 06_pilot_stability | LOO fold holding out donor=patient_107 used 7 retained donors, n_per_donor=164
+2026-07-30 13:06:12 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=149764, n_edges_after_selfloop_removal=149764, runtime_seconds=188.08327555656433, seed=493, n_workers=12)
+2026-07-30 13:06:12 | INFO    | 06_pilot_stability | loo_hold_patient_1015: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=149764, n_edges_after_selfloop_removal=149764, runtime_seconds=188.08327555656433, seed=493, n_workers=12) (188.1s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\loo_hold_patient_1015.parquet
+2026-07-30 13:06:12 | INFO    | 06_pilot_stability | LOO fold holding out donor=patient_1015 used 7 retained donors, n_per_donor=164
+2026-07-30 13:09:12 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=149577, n_edges_after_selfloop_removal=149577, runtime_seconds=179.75440073013306, seed=493, n_workers=12)
+2026-07-30 13:09:12 | INFO    | 06_pilot_stability | loo_hold_patient_1256: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=149577, n_edges_after_selfloop_removal=149577, runtime_seconds=179.75440073013306, seed=493, n_workers=12) (179.8s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\loo_hold_patient_1256.parquet
+2026-07-30 13:09:12 | INFO    | 06_pilot_stability | LOO fold holding out donor=patient_1256 used 7 retained donors, n_per_donor=164
+2026-07-30 13:12:21 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=149578, n_edges_after_selfloop_removal=149578, runtime_seconds=189.15845847129822, seed=493, n_workers=12)
+2026-07-30 13:12:21 | INFO    | 06_pilot_stability | loo_hold_patient_1016: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=149578, n_edges_after_selfloop_removal=149578, runtime_seconds=189.15845847129822, seed=493, n_workers=12) (189.2s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\loo_hold_patient_1016.parquet
+2026-07-30 13:12:21 | INFO    | 06_pilot_stability | LOO fold holding out donor=patient_1016 used 7 retained donors, n_per_donor=164
+2026-07-30 13:15:18 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=150096, n_edges_after_selfloop_removal=150096, runtime_seconds=176.2744002342224, seed=493, n_workers=12)
+2026-07-30 13:15:18 | INFO    | 06_pilot_stability | loo_hold_patient_1244: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=150096, n_edges_after_selfloop_removal=150096, runtime_seconds=176.2744002342224, seed=493, n_workers=12) (176.4s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\loo_hold_patient_1244.parquet
+2026-07-30 13:15:18 | INFO    | 06_pilot_stability | LOO fold holding out donor=patient_1244 used 7 retained donors, n_per_donor=164
+2026-07-30 13:18:09 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=151997, n_edges_after_selfloop_removal=151997, runtime_seconds=171.0216052532196, seed=493, n_workers=12)
+2026-07-30 13:18:09 | INFO    | 06_pilot_stability | loo_hold_patient_1488: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=151997, n_edges_after_selfloop_removal=151997, runtime_seconds=171.0216052532196, seed=493, n_workers=12) (171.1s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\loo_hold_patient_1488.parquet
+2026-07-30 13:18:09 | INFO    | 06_pilot_stability | LOO fold holding out donor=patient_1488 used 7 retained donors, n_per_donor=164
+2026-07-30 13:21:21 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=147743, n_edges_after_selfloop_removal=147743, runtime_seconds=191.81196665763855, seed=493, n_workers=12)
+2026-07-30 13:21:21 | INFO    | 06_pilot_stability | loo_hold_patient_101: GRNRunDiagnostics(n_cells=1148, n_genes=2738, n_tfs=1385, n_edges_raw=147743, n_edges_after_selfloop_removal=147743, runtime_seconds=191.81196665763855, seed=493, n_workers=12) (191.9s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\loo_hold_patient_101.parquet
+2026-07-30 13:21:21 | INFO    | 06_pilot_stability | LOO fold holding out donor=patient_101 used 7 retained donors, n_per_donor=164
+2026-07-30 13:24:19 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1253, n_genes=2738, n_tfs=1385, n_edges_raw=151179, n_edges_after_selfloop_removal=151179, runtime_seconds=178.0660524368286, seed=493, n_workers=12)
+2026-07-30 13:24:19 | INFO    | 06_pilot_stability | loo_hold_patient_1039: GRNRunDiagnostics(n_cells=1253, n_genes=2738, n_tfs=1385, n_edges_raw=151179, n_edges_after_selfloop_removal=151179, runtime_seconds=178.0660524368286, seed=493, n_workers=12) (178.1s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\loo_hold_patient_1039.parquet
+2026-07-30 13:24:19 | INFO    | 06_pilot_stability | LOO fold holding out donor=patient_1039 used 7 retained donors, n_per_donor=179
+2026-07-30 13:27:40 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145867, n_edges_after_selfloop_removal=145867, runtime_seconds=200.60366106033325, seed=2000, n_workers=12)
+2026-07-30 13:27:40 | INFO    | 06_pilot_stability | donor_subset_00: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145867, n_edges_after_selfloop_removal=145867, runtime_seconds=200.60366106033325, seed=2000, n_workers=12) (200.6s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_00_seed2000.parquet
+2026-07-30 13:31:02 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=144611, n_edges_after_selfloop_removal=144611, runtime_seconds=202.45148944854736, seed=2001, n_workers=12)
+2026-07-30 13:31:02 | INFO    | 06_pilot_stability | donor_subset_01: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=144611, n_edges_after_selfloop_removal=144611, runtime_seconds=202.45148944854736, seed=2001, n_workers=12) (202.5s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_01_seed2001.parquet
+2026-07-30 13:34:16 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=146238, n_edges_after_selfloop_removal=146238, runtime_seconds=193.8437638282776, seed=2002, n_workers=12)
+2026-07-30 13:34:16 | INFO    | 06_pilot_stability | donor_subset_02: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=146238, n_edges_after_selfloop_removal=146238, runtime_seconds=193.8437638282776, seed=2002, n_workers=12) (193.9s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_02_seed2002.parquet
+2026-07-30 13:37:44 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=142324, n_edges_after_selfloop_removal=142324, runtime_seconds=207.6527853012085, seed=2003, n_workers=12)
+2026-07-30 13:37:44 | INFO    | 06_pilot_stability | donor_subset_03: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=142324, n_edges_after_selfloop_removal=142324, runtime_seconds=207.6527853012085, seed=2003, n_workers=12) (207.7s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_03_seed2003.parquet
+2026-07-30 13:41:08 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145718, n_edges_after_selfloop_removal=145718, runtime_seconds=204.1001627445221, seed=2004, n_workers=12)
+2026-07-30 13:41:08 | INFO    | 06_pilot_stability | donor_subset_04: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145718, n_edges_after_selfloop_removal=145718, runtime_seconds=204.1001627445221, seed=2004, n_workers=12) (204.1s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_04_seed2004.parquet
+2026-07-30 13:44:37 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=146576, n_edges_after_selfloop_removal=146576, runtime_seconds=208.96254467964172, seed=2005, n_workers=12)
+2026-07-30 13:44:37 | INFO    | 06_pilot_stability | donor_subset_05: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=146576, n_edges_after_selfloop_removal=146576, runtime_seconds=208.96254467964172, seed=2005, n_workers=12) (209.0s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_05_seed2005.parquet
+2026-07-30 13:47:55 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1074, n_genes=2738, n_tfs=1385, n_edges_raw=147003, n_edges_after_selfloop_removal=147003, runtime_seconds=197.32652640342712, seed=2006, n_workers=12)
+2026-07-30 13:47:55 | INFO    | 06_pilot_stability | donor_subset_06: GRNRunDiagnostics(n_cells=1074, n_genes=2738, n_tfs=1385, n_edges_raw=147003, n_edges_after_selfloop_removal=147003, runtime_seconds=197.32652640342712, seed=2006, n_workers=12) (197.4s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_06_seed2006.parquet
+2026-07-30 13:51:11 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=146946, n_edges_after_selfloop_removal=146946, runtime_seconds=196.646954536438, seed=2007, n_workers=12)
+2026-07-30 13:51:11 | INFO    | 06_pilot_stability | donor_subset_07: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=146946, n_edges_after_selfloop_removal=146946, runtime_seconds=196.646954536438, seed=2007, n_workers=12) (196.7s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_07_seed2007.parquet
+2026-07-30 13:54:32 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=144395, n_edges_after_selfloop_removal=144395, runtime_seconds=200.40335774421692, seed=2008, n_workers=12)
+2026-07-30 13:54:32 | INFO    | 06_pilot_stability | donor_subset_08: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=144395, n_edges_after_selfloop_removal=144395, runtime_seconds=200.40335774421692, seed=2008, n_workers=12) (200.5s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_08_seed2008.parquet
+2026-07-30 13:57:51 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145045, n_edges_after_selfloop_removal=145045, runtime_seconds=198.45673751831055, seed=2009, n_workers=12)
+2026-07-30 13:57:51 | INFO    | 06_pilot_stability | donor_subset_09: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145045, n_edges_after_selfloop_removal=145045, runtime_seconds=198.45673751831055, seed=2009, n_workers=12) (198.5s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_09_seed2009.parquet
+2026-07-30 14:01:13 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=144770, n_edges_after_selfloop_removal=144770, runtime_seconds=202.01822209358215, seed=2010, n_workers=12)
+2026-07-30 14:01:13 | INFO    | 06_pilot_stability | donor_subset_10: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=144770, n_edges_after_selfloop_removal=144770, runtime_seconds=202.01822209358215, seed=2010, n_workers=12) (202.1s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_10_seed2010.parquet
+2026-07-30 14:04:10 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1614, n_genes=2738, n_tfs=1385, n_edges_raw=153650, n_edges_after_selfloop_removal=153650, runtime_seconds=177.3936698436737, seed=2011, n_workers=12)
+2026-07-30 14:04:10 | INFO    | 06_pilot_stability | donor_subset_11: GRNRunDiagnostics(n_cells=1614, n_genes=2738, n_tfs=1385, n_edges_raw=153650, n_edges_after_selfloop_removal=153650, runtime_seconds=177.3936698436737, seed=2011, n_workers=12) (177.4s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_11_seed2011.parquet
+2026-07-30 14:07:36 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145479, n_edges_after_selfloop_removal=145479, runtime_seconds=205.93025088310242, seed=2012, n_workers=12)
+2026-07-30 14:07:36 | INFO    | 06_pilot_stability | donor_subset_12: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145479, n_edges_after_selfloop_removal=145479, runtime_seconds=205.93025088310242, seed=2012, n_workers=12) (206.0s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_12_seed2012.parquet
+2026-07-30 14:11:00 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145386, n_edges_after_selfloop_removal=145386, runtime_seconds=203.15003895759583, seed=2013, n_workers=12)
+2026-07-30 14:11:00 | INFO    | 06_pilot_stability | donor_subset_13: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145386, n_edges_after_selfloop_removal=145386, runtime_seconds=203.15003895759583, seed=2013, n_workers=12) (203.2s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_13_seed2013.parquet
+2026-07-30 14:13:49 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1614, n_genes=2738, n_tfs=1385, n_edges_raw=155857, n_edges_after_selfloop_removal=155857, runtime_seconds=169.10980105400085, seed=2014, n_workers=12)
+2026-07-30 14:13:49 | INFO    | 06_pilot_stability | donor_subset_14: GRNRunDiagnostics(n_cells=1614, n_genes=2738, n_tfs=1385, n_edges_raw=155857, n_edges_after_selfloop_removal=155857, runtime_seconds=169.10980105400085, seed=2014, n_workers=12) (169.2s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_14_seed2014.parquet
+2026-07-30 14:17:06 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=146161, n_edges_after_selfloop_removal=146161, runtime_seconds=197.07778644561768, seed=2015, n_workers=12)
+2026-07-30 14:17:06 | INFO    | 06_pilot_stability | donor_subset_15: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=146161, n_edges_after_selfloop_removal=146161, runtime_seconds=197.07778644561768, seed=2015, n_workers=12) (197.2s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_15_seed2015.parquet
+2026-07-30 14:20:21 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=147270, n_edges_after_selfloop_removal=147270, runtime_seconds=194.54122066497803, seed=2016, n_workers=12)
+2026-07-30 14:20:21 | INFO    | 06_pilot_stability | donor_subset_16: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=147270, n_edges_after_selfloop_removal=147270, runtime_seconds=194.54122066497803, seed=2016, n_workers=12) (194.6s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_16_seed2016.parquet
+2026-07-30 14:23:37 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1074, n_genes=2738, n_tfs=1385, n_edges_raw=147788, n_edges_after_selfloop_removal=147788, runtime_seconds=195.91184735298157, seed=2017, n_workers=12)
+2026-07-30 14:23:37 | INFO    | 06_pilot_stability | donor_subset_17: GRNRunDiagnostics(n_cells=1074, n_genes=2738, n_tfs=1385, n_edges_raw=147788, n_edges_after_selfloop_removal=147788, runtime_seconds=195.91184735298157, seed=2017, n_workers=12) (195.9s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_17_seed2017.parquet
+2026-07-30 14:27:01 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145496, n_edges_after_selfloop_removal=145496, runtime_seconds=204.3131968975067, seed=2018, n_workers=12)
+2026-07-30 14:27:01 | INFO    | 06_pilot_stability | donor_subset_18: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=145496, n_edges_after_selfloop_removal=145496, runtime_seconds=204.3131968975067, seed=2018, n_workers=12) (204.4s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_18_seed2018.parquet
+2026-07-30 14:30:09 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=146752, n_edges_after_selfloop_removal=146752, runtime_seconds=187.35668897628784, seed=2019, n_workers=12)
+2026-07-30 14:30:09 | INFO    | 06_pilot_stability | donor_subset_19: GRNRunDiagnostics(n_cells=984, n_genes=2738, n_tfs=1385, n_edges_raw=146752, n_edges_after_selfloop_removal=146752, runtime_seconds=187.35668897628784, seed=2019, n_workers=12) (187.4s) -> F:\edge-trust\trustworthy_grn\results\stability\donor_aware\subset_19_seed2019.parquet
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove client Client-71d9acb4-8c40-11f1-af30-b882f2f75c10
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61958; closing.
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove client Client-71d9acb4-8c40-11f1-af30-b882f2f75c10
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Close client connection: Client-71d9acb4-8c40-11f1-af30-b882f2f75c10
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Retire worker addresses (stimulus_id='retire-workers-1785439809.0353258') (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11)
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64269'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64271'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64273'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64275'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64277'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64279'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64281'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64283'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64285'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64287'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64289'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:64291'. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61932; closing.
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61945; closing.
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61941; closing.
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61952; closing.
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61947; closing.
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61915; closing.
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61954; closing.
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61936; closing.
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61925 name: 4 (stimulus_id='handle-worker-cleanup-1785439809.051702')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61934 name: 3 (stimulus_id='handle-worker-cleanup-1785439809.0526452')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61933 name: 6 (stimulus_id='handle-worker-cleanup-1785439809.0534363')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61939 name: 2 (stimulus_id='handle-worker-cleanup-1785439809.054088')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61937 name: 1 (stimulus_id='handle-worker-cleanup-1785439809.0547056')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61906 name: 5 (stimulus_id='handle-worker-cleanup-1785439809.0553687')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61950 name: 0 (stimulus_id='handle-worker-cleanup-1785439809.0559702')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61930 name: 7 (stimulus_id='handle-worker-cleanup-1785439809.0566132')
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61929; closing.
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61949; closing.
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61957; closing.
+2026-07-30 14:30:09 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:61927; closing.
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61916 name: 9 (stimulus_id='handle-worker-cleanup-1785439809.0655522')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61938 name: 10 (stimulus_id='handle-worker-cleanup-1785439809.0660086')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61955 name: 11 (stimulus_id='handle-worker-cleanup-1785439809.0662527')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:61911 name: 8 (stimulus_id='handle-worker-cleanup-1785439809.0666244')
+2026-07-30 14:30:09 | INFO    | distributed.scheduler | Lost all workers
+2026-07-30 14:30:09 | INFO    | distributed.batched | Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:64266 remote=tcp://127.0.0.1:61927>
+Traceback (most recent call last):
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\tornado\gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\comm\tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-07-30 14:30:09 | INFO    | distributed.batched | Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:64266 remote=tcp://127.0.0.1:61929>
+Traceback (most recent call last):
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\tornado\gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\comm\tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-07-30 14:30:09 | INFO    | distributed.batched | Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:64266 remote=tcp://127.0.0.1:61949>
+Traceback (most recent call last):
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\tornado\gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\comm\tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-07-30 14:30:09 | INFO    | distributed.batched | Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:64266 remote=tcp://127.0.0.1:61957>
+Traceback (most recent call last):
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\tornado\gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\comm\tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-07-30 14:30:10 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64287' closed.
+2026-07-30 14:30:10 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64279' closed.
+2026-07-30 14:30:10 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64283' closed.
+2026-07-30 14:30:10 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64273' closed.
+2026-07-30 14:30:10 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64285' closed.
+2026-07-30 14:30:10 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64269' closed.
+2026-07-30 14:30:10 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64277' closed.
+2026-07-30 14:30:10 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64281' closed.
+2026-07-30 14:30:10 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64271' closed.
+2026-07-30 14:30:11 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64275' closed.
+2026-07-30 14:30:11 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64291' closed.
+2026-07-30 14:30:11 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:64289' closed.
+2026-07-30 14:30:11 | INFO    | distributed.scheduler | Closing scheduler. Reason: unknown
+2026-07-30 14:30:11 | INFO    | distributed.scheduler | Scheduler closing all comms
+2026-07-30 14:30:11 | INFO    | trustworthy_grn.grn | Closed Dask client and cluster.
+2026-07-30 14:31:17 | INFO    | trustworthy_grn.stability | Combined stability table: 62494 unique edges across algo/cell/rep schemes
+2026-07-30 14:31:27 | INFO    | trustworthy_grn.stability | Combined stability table: 9637 unique edges across algo/cell/rep schemes
+2026-07-30 14:31:43 | INFO    | trustworthy_grn.stability | Combined stability table: 16902 unique edges across algo/cell/rep schemes
+2026-07-30 14:32:17 | INFO    | trustworthy_grn.stability | Combined stability table: 35621 unique edges across algo/cell/rep schemes
+2026-07-30 14:33:18 | INFO    | trustworthy_grn.stability | Combined stability table: 62494 unique edges across algo/cell/rep schemes
+2026-07-30 14:33:18 | INFO    | 06_pilot_stability | Stability analysis complete: 5 algo runs, 10 cell-subsample runs, 28 donor-aware runs, 62494 unique edges evaluated.
+2026-07-30 14:33:18 | INFO    | 06_pilot_stability | Current RSS memory: 697.4 MB
+2026-07-30 14:33:18 | INFO    | 06_pilot_stability | Elapsed runtime: 5621.90 s
+2026-07-30 14:33:18 | INFO    | 06_pilot_stability | === END 06_pilot_stability ===

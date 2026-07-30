@@ -1,0 +1,2 @@
+n_cells,n_genes,n_tfs,n_edges_raw,n_edges_after_selfloop_removal,runtime_seconds,seed,n_workers
+1312,2738,1385,155477,155477,318.90806460380554,493,4

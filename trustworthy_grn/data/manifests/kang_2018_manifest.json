@@ -1,0 +1,48 @@
+{
+  "source_route": "pertpy.data.kang_2018",
+  "geo_accession": "GSE96583",
+  "download_date": "2026-07-30T12:02:01",
+  "original_filename": "kang_2018_original.h5ad",
+  "file_size_bytes": 123730582,
+  "sha256": "5846c625106a9bb6690c5843bbf76d7332d0bfbe1d16bbaa6f487c29336688e0",
+  "loader_version": "pertpy==1.1.1",
+  "shape": [
+    24673,
+    15706
+  ],
+  "obs_columns": [
+    "nCount_RNA",
+    "nFeature_RNA",
+    "tsne1",
+    "tsne2",
+    "label",
+    "cluster",
+    "cell_type",
+    "replicate",
+    "nCount_SCT",
+    "nFeature_SCT",
+    "integrated_snn_res.0.4",
+    "seurat_clusters"
+  ],
+  "var_columns": [
+    "name"
+  ],
+  "uns_keys": [],
+  "obsm_keys": [
+    "X_pca",
+    "X_umap"
+  ],
+  "layers": [
+    null
+  ],
+  "has_raw": false,
+  "expression_layer_summary": {
+    "X_is_integer_like": true,
+    "X_min": 0.0,
+    "X_max": 1668.0,
+    "has_raw": false,
+    "layers": [
+      null
+    ]
+  }
+}

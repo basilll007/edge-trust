@@ -1,0 +1,15 @@
+2026-07-30 12:07:28 | INFO    | 04_select_population | === START 04_select_population ===
+2026-07-30 12:07:28 | INFO    | 04_select_population | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 12:07:28 | INFO    | 04_select_population | Log file: logs\20260730T120728_04_select_population.log
+2026-07-30 12:07:28 | INFO    | trustworthy_grn.metadata | Metadata audit: donor_col=replicate condition_col=label celltype_col=cell_type batch_col=None
+2026-07-30 12:07:28 | INFO    | 04_select_population | Loaded processed dataset: (24562, 15701)
+2026-07-30 12:07:28 | INFO    | 04_select_population | Preferred population viable: cell type 'CD14+ Monocytes' matched against condition 'stim'. 8 of 8 donors have >= 100 cells and were retained (donors below threshold excluded per protocol).
+2026-07-30 12:07:29 | INFO    | 04_select_population | Selected population shape (unbalanced): (2765, 15701), donors=['patient_1015', 'patient_1488', 'patient_1256', 'patient_1016', 'patient_1244', 'patient_101', 'patient_107', 'patient_1039']
+2026-07-30 12:07:29 | INFO    | 04_select_population | Balanced population shape: (1312, 15701) (n_per_donor=164, 8 donors)
+2026-07-30 12:07:30 | INFO    | 04_select_population | Downloaded human TF list from https://resources.aertslab.org/cistarget/tf_lists/allTFs_hg38.txt to F:\edge-trust\trustworthy_grn\data\external\human_transcription_factors.txt
+2026-07-30 12:07:30 | INFO    | 04_select_population | TF reference list size: 1892
+2026-07-30 12:07:33 | INFO    | 04_select_population | Feature selection: original_genes=15701 hvgs=1500 tf_reference=1892 measured_tfs=1385 final_features=2738
+2026-07-30 12:07:33 | INFO    | 04_select_population | Wrote population selection report to F:\edge-trust\trustworthy_grn\reports\population_selection.md
+2026-07-30 12:07:33 | INFO    | 04_select_population | Current RSS memory: 747.1 MB
+2026-07-30 12:07:33 | INFO    | 04_select_population | Elapsed runtime: 5.16 s
+2026-07-30 12:07:33 | INFO    | 04_select_population | === END 04_select_population ===

@@ -1,0 +1,1145 @@
+{
+  "artifacts": [
+    {
+      "path": "data\\raw\\kang_2018_original.h5ad",
+      "category": "data_raw",
+      "size_bytes": 123730582,
+      "sha256": "5846c625106a9bb6690c5843bbf76d7332d0bfbe1d16bbaa6f487c29336688e0",
+      "created_at": "2026-07-30T12:02:11",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "data\\processed\\kang_2018_processed.h5ad",
+      "category": "data_processed",
+      "size_bytes": 348794687,
+      "sha256": "9d0dc085809e10886dc2dc92fe14393857ef838a60cec6da832b7d2e65866981",
+      "created_at": "2026-07-30T12:07:12",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "data\\processed\\primary_population_balanced.h5ad",
+      "category": "data_processed",
+      "size_bytes": 23762023,
+      "sha256": "f82e3f8118f783d727bdeeafe9032a22e3f072aee9237a0b83a16e0d0aac7bd6",
+      "created_at": "2026-07-30T12:07:29",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "data\\processed\\primary_population_unbalanced.h5ad",
+      "category": "data_processed",
+      "size_bytes": 47463905,
+      "sha256": "31aaedd38aed75074cf8b1a45632d95397f7dac8b01e793223b36199310c319d",
+      "created_at": "2026-07-30T12:07:29",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "data\\external\\human_transcription_factors.txt",
+      "category": "data_external",
+      "size_bytes": 11690,
+      "sha256": "3953034f84112c60d3d8ef15b0e0c8ac5fce0b40d2c7c0824c2945c70cee2523",
+      "created_at": "2026-07-30T12:07:30",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "data\\manifests\\kang_2018_manifest.json",
+      "category": "data_manifests",
+      "size_bytes": 907,
+      "sha256": "a1f654d8dac447d165c150a1978cf276197da5ba69f036904ffba8041556d2b2",
+      "created_at": "2026-07-30T12:02:11",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\baseline\\grnboost2_baseline.csv.gz",
+      "category": "results_baseline",
+      "size_bytes": 2235322,
+      "sha256": "e313620e46a01fcfa08d09e48b111972d4665b4f2f708c12e228fafc6652187e",
+      "created_at": "2026-07-30T12:13:13",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\baseline\\grnboost2_baseline.parquet",
+      "category": "results_baseline",
+      "size_bytes": 1982532,
+      "sha256": "cfc8fb21ae4c335b46ca2f50e1a01a5beda1c54b49740261223c0f925bcc3939",
+      "created_at": "2026-07-30T12:13:13",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\algorithmic\\run_seed493.parquet",
+      "category": "results_stability",
+      "size_bytes": 83822,
+      "sha256": "cce01b8d3b4d5aa700fbd7c7a37266fc7b2c2d2ac5dfa619e09a9e5cd26b3d21",
+      "created_at": "2026-07-30T12:17:14",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\algorithmic\\run_seed494.parquet",
+      "category": "results_stability",
+      "size_bytes": 83569,
+      "sha256": "ff9027bc335c0f3142d86b9086ee6a33d965029f31832c9299ce3219b9672fae",
+      "created_at": "2026-07-30T12:20:00",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\algorithmic\\run_seed495.parquet",
+      "category": "results_stability",
+      "size_bytes": 83601,
+      "sha256": "29bbb5aa32bc86f050abbce968b76073a37ae30b14d125ef3c4ac58350be30d1",
+      "created_at": "2026-07-30T12:22:45",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\algorithmic\\run_seed496.parquet",
+      "category": "results_stability",
+      "size_bytes": 83723,
+      "sha256": "e2e35457334aa85d7fba30254f00ef487f084f7e5a1780490d3c66ce1f940e66",
+      "created_at": "2026-07-30T12:25:31",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\algorithmic\\run_seed497.parquet",
+      "category": "results_stability",
+      "size_bytes": 83658,
+      "sha256": "356ad70754cf391fa5181310bd28bb03587b0d027bd88264ec119a7599b7c087",
+      "created_at": "2026-07-30T12:28:10",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\cell_subsampling\\run_00_seed1000.parquet",
+      "category": "results_stability",
+      "size_bytes": 83506,
+      "sha256": "c304f45dc621dfee943c3196b262d422db1af6efd15152c0d2c0f8e195dbb880",
+      "created_at": "2026-07-30T12:31:01",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\cell_subsampling\\run_01_seed1001.parquet",
+      "category": "results_stability",
+      "size_bytes": 83733,
+      "sha256": "24da121083beb7e855bf2b9d3c8b78dc377899129189e25aaed90df94f5ad04a",
+      "created_at": "2026-07-30T12:33:53",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\cell_subsampling\\run_02_seed1002.parquet",
+      "category": "results_stability",
+      "size_bytes": 83514,
+      "sha256": "a225032994c85be7f5251f36184b4fc05372751e68ddc6851f709222e7944202",
+      "created_at": "2026-07-30T12:36:49",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\cell_subsampling\\run_03_seed1003.parquet",
+      "category": "results_stability",
+      "size_bytes": 83351,
+      "sha256": "9b0803c854e2537102d3d25e3c7c7261d63c1dd9001c043f6a0c3720a74018cd",
+      "created_at": "2026-07-30T12:39:43",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\cell_subsampling\\run_04_seed1004.parquet",
+      "category": "results_stability",
+      "size_bytes": 83116,
+      "sha256": "cee00147ccadfe17026eaeca09efd5687fb7eb683a6f66b8405016381f10e110",
+      "created_at": "2026-07-30T12:42:40",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\cell_subsampling\\run_05_seed1005.parquet",
+      "category": "results_stability",
+      "size_bytes": 83349,
+      "sha256": "95c88f4ccfc25a2d7e2a40a537fcb1b9c7ef4e69d4f501db85a1972836cd11ae",
+      "created_at": "2026-07-30T12:45:33",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\cell_subsampling\\run_06_seed1006.parquet",
+      "category": "results_stability",
+      "size_bytes": 83275,
+      "sha256": "dd12adada9880792e91c885e89f5f101365176172358569808c14f3c74eb904e",
+      "created_at": "2026-07-30T12:48:26",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\cell_subsampling\\run_07_seed1007.parquet",
+      "category": "results_stability",
+      "size_bytes": 83403,
+      "sha256": "edbdde1c0224e51964e8a667227b85f3fcd627298a9e949c326fa66df5e1d05a",
+      "created_at": "2026-07-30T12:51:18",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\cell_subsampling\\run_08_seed1008.parquet",
+      "category": "results_stability",
+      "size_bytes": 83307,
+      "sha256": "ddf4d8c11e4a4f31b1c372c52ae23d49bf9db48a524afc618840d79e7d1ca71e",
+      "created_at": "2026-07-30T12:54:13",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\cell_subsampling\\run_09_seed1009.parquet",
+      "category": "results_stability",
+      "size_bytes": 83208,
+      "sha256": "2f57db74b1b4c1bb398e4c7a609aaa4258bbb16fe7eee69be19747353b7d9994",
+      "created_at": "2026-07-30T12:57:02",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\loo_hold_patient_101.parquet",
+      "category": "results_stability",
+      "size_bytes": 84565,
+      "sha256": "b2430cc1881106becf0c75a2ccdc7d95e16efcc498b6e225520c7588df50f17c",
+      "created_at": "2026-07-30T13:21:21",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\loo_hold_patient_1015.parquet",
+      "category": "results_stability",
+      "size_bytes": 84062,
+      "sha256": "422341ea5fb73ec55f3407436c61e88701f4f72b50b7b73cdd33a5bde79ec8a2",
+      "created_at": "2026-07-30T13:06:12",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\loo_hold_patient_1016.parquet",
+      "category": "results_stability",
+      "size_bytes": 83914,
+      "sha256": "14195f64b20eaab6d4d1a517724fe3989d12b2797872cc2bf9ba8fa9337ca10d",
+      "created_at": "2026-07-30T13:12:21",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\loo_hold_patient_1039.parquet",
+      "category": "results_stability",
+      "size_bytes": 84346,
+      "sha256": "30e5da532d1e4a2c39484362a8737f2380356a4ec0423da511b14095f9e26e6d",
+      "created_at": "2026-07-30T13:24:19",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\loo_hold_patient_107.parquet",
+      "category": "results_stability",
+      "size_bytes": 84190,
+      "sha256": "870a2a3e549046e4f1bbcc6edb4d0b927b5cadc853a155aacaa09995cf08af98",
+      "created_at": "2026-07-30T13:03:04",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\loo_hold_patient_1244.parquet",
+      "category": "results_stability",
+      "size_bytes": 83827,
+      "sha256": "0a39f1e58955326f6dd0100b56a36e3fbf201c6ac425bba226a40267a270cae4",
+      "created_at": "2026-07-30T13:15:18",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\loo_hold_patient_1256.parquet",
+      "category": "results_stability",
+      "size_bytes": 83635,
+      "sha256": "b0cdc3cf00248c42140fbced38b8fdf3ce31812e0e5602a47982623ec710e209",
+      "created_at": "2026-07-30T13:09:12",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\loo_hold_patient_1488.parquet",
+      "category": "results_stability",
+      "size_bytes": 83759,
+      "sha256": "c896286cb4dd431e4c8eaf50144f85b30cb3f8daf264d9cb1ae378e7f3c9557c",
+      "created_at": "2026-07-30T13:18:09",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_00_seed2000.parquet",
+      "category": "results_stability",
+      "size_bytes": 83802,
+      "sha256": "6867da29cdffa7e2764634b97116e659ce329358089dbc5a6d719a16d173f60f",
+      "created_at": "2026-07-30T13:27:40",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_01_seed2001.parquet",
+      "category": "results_stability",
+      "size_bytes": 83735,
+      "sha256": "6e5e093a228a39c39bd6dc0e9a0cc8aee2a9945a81de8007d729c27e16ff7329",
+      "created_at": "2026-07-30T13:31:02",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_02_seed2002.parquet",
+      "category": "results_stability",
+      "size_bytes": 83211,
+      "sha256": "0de481a35d30764381433fa9d912d0ec32185b57917a8ac8e9966a5f77a8daec",
+      "created_at": "2026-07-30T13:34:16",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_03_seed2003.parquet",
+      "category": "results_stability",
+      "size_bytes": 83663,
+      "sha256": "4e388562de12daa45c1858d3697f1b48a2607bb6fc65e1f9e142768b9788e400",
+      "created_at": "2026-07-30T13:37:44",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_04_seed2004.parquet",
+      "category": "results_stability",
+      "size_bytes": 83604,
+      "sha256": "3452a5bf9e233feba971b5d7255d71db6fb94feb28a28134a0f3616d7f6dd2f6",
+      "created_at": "2026-07-30T13:41:08",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_05_seed2005.parquet",
+      "category": "results_stability",
+      "size_bytes": 83698,
+      "sha256": "0769ccb3973bc89f1de9917299f82c6aeba1c3d753d1229cb3928707a56b9156",
+      "created_at": "2026-07-30T13:44:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_06_seed2006.parquet",
+      "category": "results_stability",
+      "size_bytes": 84126,
+      "sha256": "7badcf62d5a949b7d3b65b5272eaf4b90f8598bedfd9572a070062c47dcf02aa",
+      "created_at": "2026-07-30T13:47:55",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_07_seed2007.parquet",
+      "category": "results_stability",
+      "size_bytes": 83732,
+      "sha256": "9e0ac4a44355545e61980e726ef37ee514275ff920290953e36682119f5215cc",
+      "created_at": "2026-07-30T13:51:11",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_08_seed2008.parquet",
+      "category": "results_stability",
+      "size_bytes": 83749,
+      "sha256": "9d24906923504fcf022de766cc37e46e4729a446a1ac0ed8aea9cc5e77c02eb6",
+      "created_at": "2026-07-30T13:54:32",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_09_seed2009.parquet",
+      "category": "results_stability",
+      "size_bytes": 83508,
+      "sha256": "51390651dee2ab8ea59297a4911a7d1ba928f1fdb272df74ff372cc977ba9e49",
+      "created_at": "2026-07-30T13:57:51",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_10_seed2010.parquet",
+      "category": "results_stability",
+      "size_bytes": 83180,
+      "sha256": "3a8e35d2e543612a6edde61c5e5001d9b3fe8b67676044f00d331610a6cae946",
+      "created_at": "2026-07-30T14:01:13",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_11_seed2011.parquet",
+      "category": "results_stability",
+      "size_bytes": 85424,
+      "sha256": "096c126ff168f37e21e98af40fbefc20abe9f06842f702b689d0e9531e05fd57",
+      "created_at": "2026-07-30T14:04:10",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_12_seed2012.parquet",
+      "category": "results_stability",
+      "size_bytes": 83441,
+      "sha256": "0f42ebb1c22fcc07e06429448251f29f5878a1845da7bd55d5d1047061584bb8",
+      "created_at": "2026-07-30T14:07:36",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_13_seed2013.parquet",
+      "category": "results_stability",
+      "size_bytes": 83483,
+      "sha256": "e73b6458accb523861b90792c17b1a95c5ff06bd1137fb8ea47cb61ece7fab36",
+      "created_at": "2026-07-30T14:11:00",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_14_seed2014.parquet",
+      "category": "results_stability",
+      "size_bytes": 85389,
+      "sha256": "32997fb1616d2073f6f7671b5f9c45e5e9ea2c4a65e6c1aef8d91d9246b389c7",
+      "created_at": "2026-07-30T14:13:49",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_15_seed2015.parquet",
+      "category": "results_stability",
+      "size_bytes": 84018,
+      "sha256": "eebd57d7881c24897344128af38a432051d128c38cb319b96f28840c2ae05037",
+      "created_at": "2026-07-30T14:17:06",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_16_seed2016.parquet",
+      "category": "results_stability",
+      "size_bytes": 83742,
+      "sha256": "4641215f27bf02b584f2e61ff6664c558abdc90203d6c0313c0f1cca2c9dbda7",
+      "created_at": "2026-07-30T14:20:21",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_17_seed2017.parquet",
+      "category": "results_stability",
+      "size_bytes": 82953,
+      "sha256": "a28923dc22c6eb3affb32475e0cb96fb3ce7411a1487968ec5b3d0f11fbdb2b9",
+      "created_at": "2026-07-30T14:23:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_18_seed2018.parquet",
+      "category": "results_stability",
+      "size_bytes": 83583,
+      "sha256": "dbef3f8592830d3f46ba454821db94a5e27d415074dde777ee39e63eb572aa87",
+      "created_at": "2026-07-30T14:27:01",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\donor_aware\\subset_19_seed2019.parquet",
+      "category": "results_stability",
+      "size_bytes": 83746,
+      "sha256": "a31b9a9eaf94db0f2ff7ed4b56ffb80a4debdc0f234f8f4da166682b6a0f4bc8",
+      "created_at": "2026-07-30T14:30:09",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\edge_stability.csv.gz",
+      "category": "results_stability",
+      "size_bytes": 1855654,
+      "sha256": "16738dc662ffd506e7b220500d7d4ec07cfddc6e6598b134c079bd36dd8babd3",
+      "created_at": "2026-07-30T14:31:18",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\stability\\edge_stability.parquet",
+      "category": "results_stability",
+      "size_bytes": 1711675,
+      "sha256": "431496d3ebff1ad7e82f1a0db1abd981dfd574db4644ddcdae81200d5fbf9b3f",
+      "created_at": "2026-07-30T14:31:17",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\diagnostics\\grnboost2_smoke_test.csv",
+      "category": "results_diagnostics",
+      "size_bytes": 1701,
+      "sha256": "70d6706ececc56e37f03f150436c8ce69f3b0fa2ac00ab17780561349dd6c402",
+      "created_at": "2026-07-30T12:01:51",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\baseline_grn_summary.csv",
+      "category": "tables",
+      "size_bytes": 152,
+      "sha256": "1b9cdd8a5504aa38154d8fd84e7f9d1f22c082c3b8488e88f3ebfec0bac80843",
+      "created_at": "2026-07-30T12:13:13",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\cell_counts_by_celltype.csv",
+      "category": "tables",
+      "size_bytes": 172,
+      "sha256": "f449c1c7645b3556fd7d45e7c7374dc02938cac3e5733f35feeb390dcd7bcf58",
+      "created_at": "2026-07-30T12:04:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\cell_counts_by_condition.csv",
+      "category": "tables",
+      "size_bytes": 39,
+      "sha256": "f84c66e9f7999a97f4f5001be1c77eb97c910a26e99238b778ff8ebc4ee04c01",
+      "created_at": "2026-07-30T12:04:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\cell_counts_by_donor.csv",
+      "category": "tables",
+      "size_bytes": 169,
+      "sha256": "e89912761aa31ef9a0055c150dd487e28e4a5fee28f356b4fd1231bf5270bab5",
+      "created_at": "2026-07-30T12:04:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\cell_counts_by_donor_condition_celltype.csv",
+      "category": "tables",
+      "size_bytes": 4419,
+      "sha256": "0238cd99620a6b39bbd203e43882f4b24233176f33635b93577b5ad1f27c2278",
+      "created_at": "2026-07-30T12:04:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\dataset_overview.csv",
+      "category": "tables",
+      "size_bytes": 250,
+      "sha256": "9c5de2d588069aca5fd7e7e3cca67e0fff8cd10bfec4a4b178439589d4111b77",
+      "created_at": "2026-07-30T12:04:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\feature_selection_summary.csv",
+      "category": "tables",
+      "size_bytes": 522,
+      "sha256": "5bd293fb148b30f1db5cfaaf516422b5964e0a9e83d9ac1f635deae2d7eb5a5c",
+      "created_at": "2026-07-30T12:07:33",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\high_delta_edges.csv",
+      "category": "tables",
+      "size_bytes": 426071,
+      "sha256": "164fd9c28fcb2c3e19042957dd74a575c3b3559a6bffd3a0a3def0a1feb37bc0",
+      "created_at": "2026-07-30T14:33:18",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\high_joint_stability_edges.csv",
+      "category": "tables",
+      "size_bytes": 58073,
+      "sha256": "0dd16a5ae6a7e434e95681310f128c56e90b62560619fc2713519cab9a18248c",
+      "created_at": "2026-07-30T14:33:18",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\measured_transcription_factors.csv",
+      "category": "tables",
+      "size_bytes": 10026,
+      "sha256": "fd1877c71f4e3f442b3e0120468d77df5889f7e5494cd7cf3becd89bc7f88ed6",
+      "created_at": "2026-07-30T12:07:33",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\obs_columns.csv",
+      "category": "tables",
+      "size_bytes": 1201,
+      "sha256": "0c1be0b0d8e2283d0fde2868ca8e8092c91ab56d056f66396f12b5ae72f60a3a",
+      "created_at": "2026-07-30T12:04:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\primary_population_counts.csv",
+      "category": "tables",
+      "size_bytes": 157,
+      "sha256": "b90537220be949f372e0e4d3b13b922d7fe98138b2355a818c7068231695963a",
+      "created_at": "2026-07-30T12:07:29",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\primary_population_sampling.csv",
+      "category": "tables",
+      "size_bytes": 203,
+      "sha256": "dd6034d32d96ffb423de59a465a6398dfe7ae3fb42bbc26530b861819aa5f76b",
+      "created_at": "2026-07-30T12:07:29",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\selected_genes.csv",
+      "category": "tables",
+      "size_bytes": 50868,
+      "sha256": "38303b94750b4747e9847cf63e8bdcdfe0a76b37cbf8abacb01f08b58b7a18f3",
+      "created_at": "2026-07-30T12:07:33",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\stability_summary.csv",
+      "category": "tables",
+      "size_bytes": 449,
+      "sha256": "d7b5f6eff7c0001c27408c3d78b689f7ed8dd5bdd4b7f50239006012fd59d3da",
+      "created_at": "2026-07-30T14:33:18",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\var_columns.csv",
+      "category": "tables",
+      "size_bytes": 246844,
+      "sha256": "cf84a46074baf6121c204904a9752b998fae40ae3eeb8817b2875c7203eb9d29",
+      "created_at": "2026-07-30T12:04:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\baseline\\importance_distribution.pdf",
+      "category": "figures",
+      "size_bytes": 15930,
+      "sha256": "ce221b4e7873d6e423b99e22316fed7579932210e085be29b88c4afe715493f5",
+      "created_at": "2026-07-30T12:13:14",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\baseline\\importance_distribution.png",
+      "category": "figures",
+      "size_bytes": 35178,
+      "sha256": "d7cb6a8e6bd5f5e8e05950717b37d6dae9258a5f723949944c7ab4730b12af7b",
+      "created_at": "2026-07-30T12:13:14",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\baseline\\top_tf_outdegree.pdf",
+      "category": "figures",
+      "size_bytes": 19332,
+      "sha256": "6a2ca2e1406b79552f38b237cbe33aac3236ff382dcbd61d950f873d12025675",
+      "created_at": "2026-07-30T12:13:14",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\baseline\\top_tf_outdegree.png",
+      "category": "figures",
+      "size_bytes": 63923,
+      "sha256": "8e499b10ae0d296eac5d86add8f424a7087eec8b28adf763226590b76eb50588",
+      "created_at": "2026-07-30T12:13:14",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\metadata\\donor_by_celltype_heatmap.pdf",
+      "category": "figures",
+      "size_bytes": 19287,
+      "sha256": "2abee577d7b353eee1118c874321b514dc2c2499a7d3082ca7aba9e2035d9a86",
+      "created_at": "2026-07-30T12:04:38",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\metadata\\donor_by_celltype_heatmap.png",
+      "category": "figures",
+      "size_bytes": 69010,
+      "sha256": "86b258b93d20bbc82e447f2213045674beb543f064dbdca8d7ece4a01bc2dffc",
+      "created_at": "2026-07-30T12:04:38",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\metadata\\donor_by_condition_heatmap.pdf",
+      "category": "figures",
+      "size_bytes": 15336,
+      "sha256": "09fdad4387efe91d4b373643fbf7e4d810cb290f2b5149afb211eb456a7d4749",
+      "created_at": "2026-07-30T12:04:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\metadata\\donor_by_condition_heatmap.png",
+      "category": "figures",
+      "size_bytes": 48866,
+      "sha256": "1046dde36b12b955acc7743ca8190512cd7d760410335c251eac8c71a3c2e09f",
+      "created_at": "2026-07-30T12:04:37",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\cell_counts_by_celltype.pdf",
+      "category": "figures",
+      "size_bytes": 15581,
+      "sha256": "5ba96873e92c47a1b181675ed83f931ed2571c006bcbfe192fde8398ffc56736",
+      "created_at": "2026-07-30T12:05:51",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\cell_counts_by_celltype.png",
+      "category": "figures",
+      "size_bytes": 55456,
+      "sha256": "9c42e8a79108ba6605d9a3a89755206f7e0e8fde97046ef1e8e156398527d570",
+      "created_at": "2026-07-30T12:05:51",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\cell_counts_by_condition.pdf",
+      "category": "figures",
+      "size_bytes": 10704,
+      "sha256": "a81e6de6fcb295d0a08ccb588a0f250b03ddf7682306788ad9a04bfc7a2a1269",
+      "created_at": "2026-07-30T12:05:51",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\cell_counts_by_condition.png",
+      "category": "figures",
+      "size_bytes": 28735,
+      "sha256": "6452689154070a57cdca1211842168bd6c54325d6f81f16cc7ab2a2cbb0f5bec",
+      "created_at": "2026-07-30T12:05:51",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\cell_counts_by_donor.pdf",
+      "category": "figures",
+      "size_bytes": 13639,
+      "sha256": "19cd17f9ce8c3074a0cf80890fb5aebcf4e4e38e4dec1223d72dd2d370dcf8d7",
+      "created_at": "2026-07-30T12:05:50",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\cell_counts_by_donor.png",
+      "category": "figures",
+      "size_bytes": 50511,
+      "sha256": "ecbd52895f8a25556a97b9af0c38f0ece001d37097146477570e40044b170391",
+      "created_at": "2026-07-30T12:05:50",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\n_genes_hist.pdf",
+      "category": "figures",
+      "size_bytes": 11783,
+      "sha256": "4fade3516240c970a41ad5bc51761f23daf825b00dd663fbfdb341d41d6c6f31",
+      "created_at": "2026-07-30T12:05:50",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\n_genes_hist.png",
+      "category": "figures",
+      "size_bytes": 33293,
+      "sha256": "be72f7d4d1f078767090e0e7262ec551d54457ff49e38c0b8d569661653c92a7",
+      "created_at": "2026-07-30T12:05:50",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\total_counts_hist.pdf",
+      "category": "figures",
+      "size_bytes": 12341,
+      "sha256": "8ccc9e3d70845534c4765b10c4d1189a7b3c854d0805f3b6ffba1fae763d47d1",
+      "created_at": "2026-07-30T12:05:50",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\total_counts_hist.png",
+      "category": "figures",
+      "size_bytes": 30189,
+      "sha256": "be5ea50973bef7f2d57d9cafa8b3dd5c94c256bb9f7f65a2aa585d7770fe374d",
+      "created_at": "2026-07-30T12:05:50",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\umap_by_celltype.pdf",
+      "category": "figures",
+      "size_bytes": 451214,
+      "sha256": "c3c0e029e09fa83a7fd585d93afc9ac338831fffc4d55fcef91c0363fc2d398d",
+      "created_at": "2026-07-30T12:07:09",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\umap_by_celltype.png",
+      "category": "figures",
+      "size_bytes": 451903,
+      "sha256": "3499804ed37004171b19cca9d94911947a3995a2ca1491d82a9978a8bd231af4",
+      "created_at": "2026-07-30T12:07:08",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\umap_by_condition.pdf",
+      "category": "figures",
+      "size_bytes": 395944,
+      "sha256": "6997447f7954ba55362f53c21e19ef63db7c2a5eaf6f87bf4253e98d7fb483a9",
+      "created_at": "2026-07-30T12:07:12",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\umap_by_condition.png",
+      "category": "figures",
+      "size_bytes": 390807,
+      "sha256": "a695660b9d66ad43e3da55c87e2e7e70fa9eb287af5f3cb42410a65da3056281",
+      "created_at": "2026-07-30T12:07:11",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\umap_by_donor.pdf",
+      "category": "figures",
+      "size_bytes": 456442,
+      "sha256": "365a3ea24b0a0317bcab468ba131e7e2bfbdde842dd4ad9b2461e4c8b6cb5842",
+      "created_at": "2026-07-30T12:07:11",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\qc\\umap_by_donor.png",
+      "category": "figures",
+      "size_bytes": 568705,
+      "sha256": "04320dd8ba42b36eca4f9bf6584ad21f4b5972eca956193afa2e77c8c72bb795",
+      "created_at": "2026-07-30T12:07:10",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\delta_distribution.pdf",
+      "category": "figures",
+      "size_bytes": 14466,
+      "sha256": "2d22eb99a3ea106cc5ee5e240c5f8158fdc420c555deaf7c70744e8ed3e2c64d",
+      "created_at": "2026-07-30T14:33:57",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\delta_distribution.png",
+      "category": "figures",
+      "size_bytes": 33419,
+      "sha256": "e20589fcf8c39eadca996111450e3d836adac4aaaa6ab2b34e850fad83f75746",
+      "created_at": "2026-07-30T14:33:57",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\recurrent_edges_by_threshold.pdf",
+      "category": "figures",
+      "size_bytes": 16139,
+      "sha256": "026eadd881d449e4a4f18ec46137c357b5da32589c1bb8e9fd1a7c825e2f803b",
+      "created_at": "2026-07-30T14:33:58",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\recurrent_edges_by_threshold.png",
+      "category": "figures",
+      "size_bytes": 75304,
+      "sha256": "460740827a3eff7943fcdab6cc746a886146b9bfb08793d8e70d9109c8c73859",
+      "created_at": "2026-07-30T14:33:58",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\s_algo_vs_s_cell.pdf",
+      "category": "figures",
+      "size_bytes": 78337,
+      "sha256": "ea5f675345a947a08dd18e87a920618f3dd5fa4c5621c285e8fabd061d92e3d1",
+      "created_at": "2026-07-30T14:33:58",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\s_algo_vs_s_cell.png",
+      "category": "figures",
+      "size_bytes": 60035,
+      "sha256": "8c137297dc316a4c7026f72251bf607476d8356f439ee448f2eca2d339c6fb51",
+      "created_at": "2026-07-30T14:33:57",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\s_cell_vs_s_rep.pdf",
+      "category": "figures",
+      "size_bytes": 125577,
+      "sha256": "d2f63a82130cc7f9dd2ef33d097989eb0339b02b97f1f4ad78ed9bbe9a73bc45",
+      "created_at": "2026-07-30T14:33:56",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\s_cell_vs_s_rep.png",
+      "category": "figures",
+      "size_bytes": 92939,
+      "sha256": "491bbf3a3ccb8fc1cd8eef2f1e620338db634309d0b84cbfb245b502c872171b",
+      "created_at": "2026-07-30T14:33:55",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\stability_scheme_comparison.pdf",
+      "category": "figures",
+      "size_bytes": 32764,
+      "sha256": "f938d7ffb565a83d75ef9a3927ec71f67b52dd6b72207b8afe53aaade6534bb3",
+      "created_at": "2026-07-30T14:33:59",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\stability_scheme_comparison.png",
+      "category": "figures",
+      "size_bytes": 40557,
+      "sha256": "b31f74d6b93e0035b4a2903a62c6ad25137c013f944d46187b0548418ba6f5f9",
+      "created_at": "2026-07-30T14:33:58",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\trusted_subnetwork.pdf",
+      "category": "figures",
+      "size_bytes": 21399,
+      "sha256": "d27772f432511ed48707677f748bb2b17cd10eb6e728b9d7e9ee6f5ed0d39fdc",
+      "created_at": "2026-07-30T14:34:00",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\stability\\trusted_subnetwork.png",
+      "category": "figures",
+      "size_bytes": 132423,
+      "sha256": "0b23017c53e0e31361554b02babee4d836cd438ea3b420d81f01b01e09a93796",
+      "created_at": "2026-07-30T14:34:00",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "reports\\data_audit.md",
+      "category": "reports",
+      "size_bytes": 1375,
+      "sha256": "eb89475066c996fe4ade108dd29c41b11d201efdc6c3966ab07b94c664f4e0a6",
+      "created_at": "2026-07-30T12:04:38",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "reports\\environment_report.md",
+      "category": "reports",
+      "size_bytes": 1727,
+      "sha256": "50d1d37fbb5bec474c0b7cbf6bcb57b772c06d1b3bbd68a9a07aa0d28b0c3284",
+      "created_at": "2026-07-30T12:01:51",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "reports\\initial_analysis.md",
+      "category": "reports",
+      "size_bytes": 5764,
+      "sha256": "5dbea73a30ccc43f3265aee91dadcd0a34313aaac699d1a082c512406d4bd6b2",
+      "created_at": "2026-07-30T14:34:00",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "reports\\limitations.md",
+      "category": "reports",
+      "size_bytes": 4954,
+      "sha256": "6a40b24e179b12a4c5d90f3285c80a0ee19564cca3c30b00bc275944ed22ef97",
+      "created_at": "2026-07-30T12:13:24",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "reports\\methodological_research.md",
+      "category": "reports",
+      "size_bytes": 12502,
+      "sha256": "833880da6c1360e00f521105e52c8dd801093be2ffcbb49964a6fdd2ee171485",
+      "created_at": "2026-07-30T12:11:54",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "reports\\population_selection.md",
+      "category": "reports",
+      "size_bytes": 1817,
+      "sha256": "6cd788b2f91d1a31bfe60698bef2e703f351c1ba860b97828160db025208c54f",
+      "created_at": "2026-07-30T12:07:33",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "requirements.lock",
+      "category": "environment",
+      "size_bytes": 4228,
+      "sha256": "d2352f02a2395dbb8acb820dbad084035d0fc18fcf2e2b2fa7924f843f3a5573",
+      "created_at": "2026-07-30T14:36:55",
+      "producing_script": "bootstrap",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "reports\\run_summary.md",
+      "category": "reports",
+      "size_bytes": 9614,
+      "sha256": "6bee8ffe81a443211b69ce519c62083ecefb635dffc215c4aaf1213ffdcee283",
+      "created_at": "2026-07-30T14:35:56",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    }
+  ],
+  "updated_at": "2026-07-30T14:36:56"
+}

@@ -1,0 +1,6 @@
+2026-07-30 12:04:57 | INFO    | 03_preprocess | === START 03_preprocess ===
+2026-07-30 12:04:57 | INFO    | 03_preprocess | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 12:04:57 | INFO    | 03_preprocess | Log file: logs\20260730T120457_03_preprocess.log
+2026-07-30 12:04:57 | INFO    | 03_preprocess | Loading raw dataset from F:\edge-trust\trustworthy_grn\data\raw\kang_2018_original.h5ad
+2026-07-30 12:04:57 | INFO    | 03_preprocess | Input shape: (24673, 15706)
+2026-07-30 12:04:57 | WARNING | 03_preprocess | Source h5ad contains an anomalous unnamed (key=None) layer (artifact of the Seurat/SCT export used upstream by pertpy's kang_2018 loader). identical_to_X=True. Dropping it before further processing since adata.X already carries the same raw counts and h5ad round-tripping requires string layer keys.

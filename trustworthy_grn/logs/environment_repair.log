@@ -1,0 +1,106 @@
+GRNBoost2 / Arboreto compatibility repair log
+==============================================
+
+Problem 1: pip install failures on Windows due to path length (unrelated to
+GRNBoost2 itself, but blocked the whole environment build).
+--------------------------------------------------------------------------
+Symptom:
+  ERROR: Could not install packages due to an OSError: [Errno 2] No such
+  file or directory: '...\\.venv\\Lib\\site-packages\\orbax\\checkpoint\\
+  experimental\\v1\\_src\\testing\\compatibility\\checkpoints\\...\\<hash>'
+  HINT: This error might have occurred since this system does not have
+  Windows Long Path support enabled.
+
+Investigation:
+  - pertpy (a required package) hard-depends on flax, which hard-depends on
+    orbax-checkpoint.
+  - orbax-checkpoint's newest releases (>=0.7, confirmed on 0.12.1) ship an
+    "experimental/v1" test-fixture tree with extremely deep nested
+    directories used for checkpoint-format compatibility testing. The full
+    path exceeds the Windows 260-character MAX_PATH limit even from a
+    reasonably short project path.
+  - Enabling Windows' registry-level LongPathsEnabled setting was
+    considered but requires elevated (admin) privileges and a system-wide,
+    hard-to-reverse change; the execution harness's safety policy declined
+    to run that registry edit, and per protocol we do not route around
+    safety controls. A user-space fix was sought instead.
+
+Repair attempted and successful:
+  - Installed an older orbax-checkpoint release (0.6.4) that predates the
+    deeply-nested "experimental/v1" test-fixture tree, via
+    `pip install orbax-checkpoint==0.6.4`.
+  - Pinned this version with a constraints file
+    (logs/pip_constraints.txt: `orbax-checkpoint==0.6.4`) so that
+    subsequent `pip install -c logs/pip_constraints.txt pertpy ...` calls
+    would not let pip's resolver silently upgrade it back to a
+    long-path-incompatible release.
+  - Verified flax 0.12.8 and pertpy 1.1.1 both import and function correctly
+    against orbax-checkpoint 0.6.4.
+  - This is a defensible, minimal, reversible fix: no admin rights used, no
+    project files touched outside the venv, and the exact deviation from
+    "just pip install pertpy" is recorded here and in requirements.lock.
+
+Problem 2: GRNBoost2 (via Arboreto) fails against the modern Dask/Distributed
+stack installed for the rest of the project.
+------------------------------------------------------------------------------
+Symptom (reproduced with a tiny synthetic matrix):
+  TypeError: Server.__init__() got an unexpected keyword argument
+  'diagnostics_port'
+  ... raised from distributed/worker.py, triggered by
+  arboreto/algo.py:_prepare_client() calling
+  `LocalCluster(diagnostics_port=None)` whenever grnboost2() is invoked
+  with its default `client_or_address='local'`.
+
+Investigation:
+  - Confirmed `dask==2026.7.1` / `distributed==2026.7.1` were installed
+    (required as reasonably current versions for the rest of the stack;
+    also the versions pip's resolver picked for pertpy/scanpy/etc.).
+  - Confirmed via `pip index versions` and by installing from
+    `git+https://github.com/aertslab/arboreto.git` that the official
+    GitHub repository's `master` branch is IDENTICAL to the last PyPI
+    release (0.1.6, from 2018) -- there is no newer, Dask-2020s-compatible
+    release upstream. Per protocol instruction #8, GRNBoost2 was NOT
+    replaced with GENIE3, LightGBM, or any other algorithm; the search was
+    strictly for a way to keep running the same GRNBoost2 implementation.
+  - Attempted the documented mitigation of pinning Dask/Distributed down to
+    an older, `diagnostics_port`-compatible release (`dask==2021.11.2`,
+    `distributed==2021.11.2`, versions commonly used in SCENIC/Arboreto
+    tutorials). This reproduces cleanly but then fails at import time with
+    `ModuleNotFoundError: No module named 'numpy.compat'`, because
+    `numpy.compat` was removed in NumPy 2.0 and this project's NumPy
+    version (2.4.6, required by anndata/pandas/scanpy) is >= 2.0. No
+    version of Dask both (a) still accepts `diagnostics_port` and (b)
+    supports NumPy >= 2.0 -- the two constraints do not overlap in the
+    package's release history. Downgrading NumPy project-wide to
+    accommodate an 8-year-old Arboreto release was rejected as
+    indefensible: it would break anndata/scanpy/pertpy/pandas, i.e. cause a
+    much larger compatibility cascade than the problem it would solve.
+  - Read `arboreto/algo.py` source directly. `_prepare_client()` only calls
+    the broken `LocalCluster(diagnostics_port=None)` when
+    `client_or_address` is `None` or the literal string `'local'` (the
+    default). When `client_or_address` is passed an already-constructed
+    `distributed.Client` instance, `_prepare_client()` returns it directly
+    without ever touching `LocalCluster`.
+
+Repair applied (kept GRNBoost2, no algorithm substitution):
+  - `trustworthy_grn.grn.run_grnboost2()` now ALWAYS constructs an explicit
+    `distributed.Client` (via `trustworthy_grn.grn.make_local_dask_client`,
+    which calls the modern, currently-supported `LocalCluster(...)`
+    constructor with no deprecated kwargs) and passes it to
+    `grnboost2(client_or_address=client, ...)`, whether or not the caller
+    supplied one. This is Arboreto's own documented "explicit client"
+    execution mode (see its docstring: "a Client instance: the specified
+    Client instance will be used to perform the computation"), so no
+    Arboreto source code was modified or patched -- only the officially
+    supported call pattern was used to avoid the one broken code path.
+  - Verified end-to-end with the deterministic synthetic smoke test
+    (3 TFs, 60 cells x 10 genes, one injected linear TF1->G0 signal):
+    GRNBoost2 completed and correctly ranked TF1->G0 as the top edge.
+    See results/diagnostics/grnboost2_smoke_test.csv.
+
+Final pinned/repaired versions (see requirements.lock for the complete set):
+  - numpy 2.4.6, dask 2026.7.1, distributed 2026.7.1
+  - orbax-checkpoint 0.6.4 (pinned below its normal resolver-selected
+    version to avoid the Windows long-path issue)
+  - arboreto 0.1.6 (from the official GitHub repository, identical to the
+    last PyPI release; used via the explicit-Client call pattern only)

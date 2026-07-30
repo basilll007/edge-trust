@@ -1,0 +1,9 @@
+2026-07-30 12:04:02 | INFO    | 02_audit_metadata | === START 02_audit_metadata ===
+2026-07-30 12:04:02 | INFO    | 02_audit_metadata | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 12:04:02 | INFO    | 02_audit_metadata | Log file: logs\20260730T120402_02_audit_metadata.log
+2026-07-30 12:04:02 | INFO    | 02_audit_metadata | Loading raw dataset from F:\edge-trust\trustworthy_grn\data\raw\kang_2018_original.h5ad
+2026-07-30 12:04:02 | INFO    | 02_audit_metadata | Loaded adata.shape=(24673, 15706)
+2026-07-30 12:04:03 | INFO    | 02_audit_metadata | Wrote data audit report to F:\edge-trust\trustworthy_grn\reports\data_audit.md
+2026-07-30 12:04:03 | INFO    | 02_audit_metadata | Current RSS memory: 392.2 MB
+2026-07-30 12:04:03 | INFO    | 02_audit_metadata | Elapsed runtime: 1.14 s
+2026-07-30 12:04:03 | INFO    | 02_audit_metadata | === END 02_audit_metadata ===

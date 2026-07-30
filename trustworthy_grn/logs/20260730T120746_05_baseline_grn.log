@@ -1,0 +1,65 @@
+2026-07-30 12:07:46 | INFO    | 05_baseline_grn | === START 05_baseline_grn ===
+2026-07-30 12:07:46 | INFO    | 05_baseline_grn | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 12:07:46 | INFO    | 05_baseline_grn | Log file: logs\20260730T120746_05_baseline_grn.log
+2026-07-30 12:07:46 | INFO    | 05_baseline_grn | Baseline GRN input: 1312 cells x 2738 genes, 1385 TFs, seed=493
+2026-07-30 12:07:47 | INFO    | distributed.http.proxy | To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-07-30 12:07:47 | INFO    | distributed.scheduler | State start
+2026-07-30 12:07:47 | INFO    | distributed.scheduler |   Scheduler at:     tcp://127.0.0.1:49240
+2026-07-30 12:07:47 | INFO    | distributed.scheduler |   dashboard at:  http://127.0.0.1:8787/status
+2026-07-30 12:07:47 | INFO    | distributed.scheduler | Registering Worker plugin shuffle
+2026-07-30 12:07:47 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:49244'
+2026-07-30 12:07:47 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:49249'
+2026-07-30 12:07:47 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:49246'
+2026-07-30 12:07:47 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:49252'
+2026-07-30 12:07:51 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:49265 name: 0
+2026-07-30 12:07:51 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:49265
+2026-07-30 12:07:51 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:49269
+2026-07-30 12:07:51 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:49266 name: 1
+2026-07-30 12:07:51 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:49266
+2026-07-30 12:07:51 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:49271
+2026-07-30 12:07:51 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:49267 name: 3
+2026-07-30 12:07:51 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:49267
+2026-07-30 12:07:51 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:49273
+2026-07-30 12:07:51 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:49274 name: 2
+2026-07-30 12:07:51 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:49274
+2026-07-30 12:07:51 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:49276
+2026-07-30 12:07:51 | INFO    | distributed.scheduler | Receive client connection: Client-328784f4-8c39-11f1-ab94-b882f2f75c10
+2026-07-30 12:07:51 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:49277
+2026-07-30 12:07:51 | INFO    | trustworthy_grn.grn | Started local Dask cluster: http://127.0.0.1:8787/status
+2026-07-30 12:13:12 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1312, n_genes=2738, n_tfs=1385, n_edges_raw=155477, n_edges_after_selfloop_removal=155477, runtime_seconds=318.90806460380554, seed=493, n_workers=4)
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Remove client Client-328784f4-8c39-11f1-ab94-b882f2f75c10
+2026-07-30 12:13:12 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:49277; closing.
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Remove client Client-328784f4-8c39-11f1-ab94-b882f2f75c10
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Close client connection: Client-328784f4-8c39-11f1-ab94-b882f2f75c10
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Retire worker addresses (stimulus_id='retire-workers-1785431592.0230367') (0, 1, 2, 3)
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:49244'. Reason: nanny-close
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:49246'. Reason: nanny-close
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:49249'. Reason: nanny-close
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:49252'. Reason: nanny-close
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 12:13:12 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:49271; closing.
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:49266 name: 1 (stimulus_id='handle-worker-cleanup-1785431592.027812')
+2026-07-30 12:13:12 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:49269; closing.
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:49265 name: 0 (stimulus_id='handle-worker-cleanup-1785431592.0292912')
+2026-07-30 12:13:12 | INFO    | distributed.core | Connection to tcp://127.0.0.1:49273 has been closed.
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:49267 name: 3 (stimulus_id='handle-worker-cleanup-1785431592.0300653')
+2026-07-30 12:13:12 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:49276; closing.
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:49274 name: 2 (stimulus_id='handle-worker-cleanup-1785431592.0322657')
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Lost all workers
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:49249' closed.
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:49244' closed.
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:49252' closed.
+2026-07-30 12:13:12 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:49246' closed.
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Closing scheduler. Reason: unknown
+2026-07-30 12:13:12 | INFO    | distributed.scheduler | Scheduler closing all comms
+2026-07-30 12:13:12 | INFO    | trustworthy_grn.grn | Closed Dask client and cluster.
+2026-07-30 12:13:12 | INFO    | 05_baseline_grn | Baseline GRN diagnostics: GRNRunDiagnostics(n_cells=1312, n_genes=2738, n_tfs=1385, n_edges_raw=155477, n_edges_after_selfloop_removal=155477, runtime_seconds=318.90806460380554, seed=493, n_workers=4)
+2026-07-30 12:13:13 | INFO    | 05_baseline_grn | Saved 155477 baseline edges.
+2026-07-30 12:13:14 | INFO    | trustworthy_grn.plotting | Saved figure: F:\edge-trust\trustworthy_grn\figures\baseline\top_tf_outdegree.{png,pdf}
+2026-07-30 12:13:14 | INFO    | trustworthy_grn.plotting | Saved figure: F:\edge-trust\trustworthy_grn\figures\baseline\importance_distribution.{png,pdf}
+2026-07-30 12:13:14 | INFO    | 05_baseline_grn | Current RSS memory: 416.8 MB
+2026-07-30 12:13:14 | INFO    | 05_baseline_grn | Elapsed runtime: 328.56 s
+2026-07-30 12:13:14 | INFO    | 05_baseline_grn | === END 05_baseline_grn ===

@@ -1,0 +1,51 @@
+# Pilot-stage configuration for the dependence-aware GRN stability stress test.
+# All stochastic steps must read their seeds from this file -- no unexplained
+# constants should appear in src/ or scripts/.
+
+project_seed: 493
+
+# --- population selection --------------------------------------------------
+preferred_cell_type: "CD14 monocyte"
+primary_condition: "stimulated"          # IFN-beta stimulated arm of Kang et al. 2018
+control_condition: "control"
+minimum_donors_for_preferred_population: 6
+preferred_donor_count: 8
+
+# --- balancing ---------------------------------------------------------------
+minimum_cells_per_donor: 100
+max_cells_per_donor: 500
+
+# --- feature / TF selection --------------------------------------------------
+n_hvgs: 1500
+tf_reference: "lambert_2018_human_tfs"   # see references/sources.bib
+
+# --- baseline GRN --------------------------------------------------------------
+# max_dask_workers=12 on this 32-core/31GB-RAM execution host: baseline timing
+# (4 workers, 2738 genes x 1385 TFs x 1312 cells) measured 319s/run; with 43
+# total stability runs at the same feature/TF universe (protocol requires a
+# FIXED feature/TF universe across all runs), 4 workers would need ~3.8h
+# wall-clock. Raised to 12 workers (2GB memory_limit each = 24GB of 31GB RAM,
+# leaving headroom for the driver process) to keep the pilot within a single
+# working session without reducing the protocol's specified run counts.
+grnboost2_seed: 493
+max_dask_workers: 12
+
+# --- pilot stability design ---------------------------------------------------
+algorithmic_runs: 5
+algorithmic_seeds: [493, 494, 495, 496, 497]
+
+cell_subsample_runs: 10
+cell_subsample_fraction: 0.8
+cell_subsample_seed_start: 1000   # seeds 1000..1009, stratified by donor
+
+donor_subset_runs: 20
+donor_subset_size: 6              # adapted automatically if fewer than 8 donors remain
+donor_subset_seed_start: 2000     # seeds 2000..2019
+
+leave_one_donor_out: true
+
+top_k: 5000
+evaluation_k: [500, 1000, 2500, 5000]
+
+# --- exploratory biological interpretation (NOT part of T_stab) --------------
+collectri_enabled: true

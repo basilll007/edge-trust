@@ -1,0 +1,125 @@
+replicate,label,cell_type,n_cells
+patient_101,ctrl,CD4 T cells,353
+patient_101,ctrl,CD14+ Monocytes,207
+patient_101,ctrl,B cells,106
+patient_101,ctrl,NK cells,65
+patient_101,ctrl,CD8 T cells,29
+patient_101,ctrl,FCGR3A+ Monocytes,72
+patient_101,ctrl,Dendritic cells,25
+patient_101,ctrl,Megakaryocytes,1
+patient_101,stim,CD4 T cells,467
+patient_101,stim,CD14+ Monocytes,269
+patient_101,stim,B cells,141
+patient_101,stim,NK cells,84
+patient_101,stim,CD8 T cells,54
+patient_101,stim,FCGR3A+ Monocytes,112
+patient_101,stim,Dendritic cells,39
+patient_107,ctrl,CD4 T cells,180
+patient_107,ctrl,CD14+ Monocytes,210
+patient_107,ctrl,B cells,44
+patient_107,ctrl,NK cells,37
+patient_107,ctrl,CD8 T cells,8
+patient_107,ctrl,FCGR3A+ Monocytes,24
+patient_107,ctrl,Dendritic cells,14
+patient_107,stim,CD4 T cells,199
+patient_107,stim,CD14+ Monocytes,179
+patient_107,stim,B cells,60
+patient_107,stim,NK cells,40
+patient_107,stim,CD8 T cells,10
+patient_107,stim,FCGR3A+ Monocytes,20
+patient_107,stim,Dendritic cells,16
+patient_107,stim,Megakaryocytes,1
+patient_1015,ctrl,CD4 T cells,951
+patient_1015,ctrl,CD14+ Monocytes,859
+patient_1015,ctrl,B cells,459
+patient_1015,ctrl,NK cells,179
+patient_1015,ctrl,CD8 T cells,85
+patient_1015,ctrl,FCGR3A+ Monocytes,164
+patient_1015,ctrl,Dendritic cells,40
+patient_1015,ctrl,Megakaryocytes,1
+patient_1015,stim,CD4 T cells,835
+patient_1015,stim,CD14+ Monocytes,718
+patient_1015,stim,B cells,366
+patient_1015,stim,NK cells,175
+patient_1015,stim,CD8 T cells,60
+patient_1015,stim,FCGR3A+ Monocytes,159
+patient_1015,stim,Dendritic cells,36
+patient_1015,stim,Megakaryocytes,3
+patient_1016,ctrl,CD4 T cells,502
+patient_1016,ctrl,CD14+ Monocytes,393
+patient_1016,ctrl,B cells,125
+patient_1016,ctrl,NK cells,90
+patient_1016,ctrl,CD8 T cells,504
+patient_1016,ctrl,FCGR3A+ Monocytes,81
+patient_1016,ctrl,Dendritic cells,27
+patient_1016,ctrl,Megakaryocytes,1
+patient_1016,stim,CD4 T cells,461
+patient_1016,stim,CD14+ Monocytes,355
+patient_1016,stim,B cells,123
+patient_1016,stim,NK cells,98
+patient_1016,stim,CD8 T cells,489
+patient_1016,stim,FCGR3A+ Monocytes,89
+patient_1016,stim,Dendritic cells,20
+patient_1039,ctrl,CD4 T cells,201
+patient_1039,ctrl,CD14+ Monocytes,126
+patient_1039,ctrl,B cells,26
+patient_1039,ctrl,NK cells,21
+patient_1039,ctrl,CD8 T cells,9
+patient_1039,ctrl,FCGR3A+ Monocytes,15
+patient_1039,ctrl,Dendritic cells,10
+patient_1039,ctrl,Megakaryocytes,53
+patient_1039,stim,CD4 T cells,302
+patient_1039,stim,CD14+ Monocytes,164
+patient_1039,stim,B cells,41
+patient_1039,stim,NK cells,22
+patient_1039,stim,CD8 T cells,11
+patient_1039,stim,FCGR3A+ Monocytes,25
+patient_1039,stim,Dendritic cells,18
+patient_1039,stim,Megakaryocytes,58
+patient_1244,ctrl,CD4 T cells,1108
+patient_1244,ctrl,CD14+ Monocytes,418
+patient_1244,ctrl,B cells,118
+patient_1244,ctrl,NK cells,102
+patient_1244,ctrl,CD8 T cells,29
+patient_1244,ctrl,FCGR3A+ Monocytes,41
+patient_1244,ctrl,Dendritic cells,62
+patient_1244,ctrl,Megakaryocytes,1
+patient_1244,stim,CD4 T cells,892
+patient_1244,stim,CD14+ Monocytes,300
+patient_1244,stim,B cells,96
+patient_1244,stim,NK cells,107
+patient_1244,stim,CD8 T cells,12
+patient_1244,stim,FCGR3A+ Monocytes,17
+patient_1244,stim,Dendritic cells,37
+patient_1244,stim,Megakaryocytes,3
+patient_1256,ctrl,CD4 T cells,1049
+patient_1256,ctrl,CD14+ Monocytes,402
+patient_1256,ctrl,B cells,218
+patient_1256,ctrl,NK cells,242
+patient_1256,ctrl,CD8 T cells,114
+patient_1256,ctrl,FCGR3A+ Monocytes,47
+patient_1256,ctrl,Dendritic cells,34
+patient_1256,ctrl,Megakaryocytes,2
+patient_1256,stim,CD4 T cells,993
+patient_1256,stim,CD14+ Monocytes,387
+patient_1256,stim,B cells,219
+patient_1256,stim,NK cells,186
+patient_1256,stim,CD8 T cells,132
+patient_1256,stim,FCGR3A+ Monocytes,57
+patient_1256,stim,Dendritic cells,48
+patient_1256,stim,Megakaryocytes,4
+patient_1488,ctrl,CD4 T cells,1216
+patient_1488,ctrl,CD14+ Monocytes,317
+patient_1488,ctrl,B cells,220
+patient_1488,ctrl,NK cells,119
+patient_1488,ctrl,CD8 T cells,33
+patient_1488,ctrl,FCGR3A+ Monocytes,76
+patient_1488,ctrl,Dendritic cells,46
+patient_1488,ctrl,Megakaryocytes,4
+patient_1488,stim,CD4 T cells,1529
+patient_1488,stim,CD14+ Monocytes,393
+patient_1488,stim,B cells,289
+patient_1488,stim,NK cells,149
+patient_1488,stim,CD8 T cells,42
+patient_1488,stim,FCGR3A+ Monocytes,90
+patient_1488,stim,Dendritic cells,57

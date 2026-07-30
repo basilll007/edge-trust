@@ -1,0 +1,33 @@
+2026-07-30 12:01:25 | INFO    | 00_environment_check | === START 00_environment_check ===
+2026-07-30 12:01:25 | INFO    | 00_environment_check | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 12:01:25 | INFO    | 00_environment_check | Log file: logs\20260730T120125_00_environment_check.log
+2026-07-30 12:01:25 | INFO    | 00_environment_check | Loaded config, project_seed=493
+2026-07-30 12:01:25 | INFO    | 00_environment_check | Resource info: {'python_version': '3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]', 'platform': 'Windows-11-10.0.26200-SP0', 'processor': 'AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD', 'cpu_count': 32, 'total_ram_gb': 31.05}
+2026-07-30 12:01:27 | INFO    | 00_environment_check | Import OK: anndata == 0.13.2
+2026-07-30 12:01:30 | INFO    | 00_environment_check | Import OK: scanpy == 1.12.3
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: pertpy == 1.1.1
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: numpy == 2.4.6
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: pandas == 3.0.5
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: scipy == 1.18.0
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: sklearn == 1.9.0
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: statsmodels == 0.14.6
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: matplotlib == 3.11.1
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: pyarrow == 25.0.0
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: yaml == 6.0.3
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: requests == 2.34.2
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: tqdm == 4.70.0
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: networkx == 3.6.1
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: dask == 2026.7.1
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: distributed == 2026.7.1
+2026-07-30 12:01:37 | INFO    | 00_environment_check | Import OK: arboreto == unknown
+2026-07-30 12:01:38 | INFO    | 00_environment_check | Import OK: decoupler == 2.2.0
+2026-07-30 12:01:44 | INFO    | 00_environment_check | Import OK: omnipath == 1.0.12
+2026-07-30 12:01:44 | INFO    | 00_environment_check | Import OK: pytest == 9.1.1
+2026-07-30 12:01:44 | INFO    | 00_environment_check | Import OK: ruff == unknown
+2026-07-30 12:01:44 | INFO    | 00_environment_check | Smoke test matrix: 120 cells x 20 genes, TFs=['TF1', 'TF2', 'TF3']
+2026-07-30 12:01:51 | INFO    | 00_environment_check | Top edge in smoke test: TF1 -> GENE0 (importance=26.6666)
+2026-07-30 12:01:51 | INFO    | 00_environment_check | Smoke test diagnostics: GRNRunDiagnostics(n_cells=120, n_genes=20, n_tfs=3, n_edges_raw=57, n_edges_after_selfloop_removal=57, runtime_seconds=3.369915723800659, seed=493, n_workers=1)
+2026-07-30 12:01:52 | INFO    | 00_environment_check | Registered Jupyter kernel 'trustworthy_grn'.
+2026-07-30 12:01:52 | INFO    | 00_environment_check | Current RSS memory: 482.7 MB
+2026-07-30 12:01:52 | INFO    | 00_environment_check | Elapsed runtime: 27.83 s
+2026-07-30 12:01:52 | INFO    | 00_environment_check | === END 00_environment_check ===

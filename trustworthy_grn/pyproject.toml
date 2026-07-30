@@ -1,0 +1,20 @@
+[project]
+name = "trustworthy_grn"
+version = "0.1.0"
+description = "Dependence-aware stress test of single-cell regulatory edges (Kang et al. 2018 PBMC pilot)"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

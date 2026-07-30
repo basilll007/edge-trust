@@ -1,0 +1,14 @@
+field,value
+n_obs,24673
+n_vars,15706
+X_expression_state,raw_counts
+X_is_integer_like,True
+has_raw_layer,False
+layers,None
+donor_col,replicate
+condition_col,label
+celltype_col,cell_type
+batch_col,
+n_donors,8
+n_conditions,2
+n_celltypes,8

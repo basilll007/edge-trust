@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
+data/raw/*.h5ad
+data/interim/*.h5ad
+data/processed/*.h5ad
+# pertpy/pooch caches its own copy of the downloaded dataset at data/*.h5ad
+# (relative to cwd) in addition to our explicit data/raw/ copy -- not part
+# of this project's defined structure and redundant with data/raw/.
+data/*.h5ad
+dask-worker-space/
+.DS_Store
+# NOTE: logs/*.log files are intentionally tracked (not ignored) -- the
+# protocol requires every script's provenance log to be saved and committed.

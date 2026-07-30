@@ -1,0 +1,13 @@
+name: trustworthy_grn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.in
+# NOTE: this project was actually built with a plain `venv` (see
+# scripts/bootstrap.ps1 / bootstrap.sh and reports/environment_report.md)
+# because no conda installation was available in the execution environment.
+# This file is provided as an alternative reproduction path for users who
+# prefer conda/mamba.

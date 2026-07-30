@@ -1,0 +1,41 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.4, pytest-9.1.1, pluggy-1.6.0 -- F:\edge-trust\trustworthy_grn\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: F:\edge-trust\trustworthy_grn
+configfile: pyproject.toml
+plugins: anyio-4.14.2, fast-array-utils-1.5, jaxtyping-0.3.11, typeguard-4.6.0, zarr-3.3.0
+collecting ... collected 31 items
+
+tests/test_metadata.py::test_audit_obs_detects_expected_columns PASSED   [  3%]
+tests/test_metadata.py::test_audit_obs_handles_missing_batch_column PASSED [  6%]
+tests/test_metadata.py::test_cross_tab_counts_single_column PASSED       [  9%]
+tests/test_metadata.py::test_cross_tab_counts_two_columns PASSED         [ 12%]
+tests/test_sampling.py::test_balanced_donor_sample_exact_count_per_donor PASSED [ 16%]
+tests/test_sampling.py::test_balanced_donor_sample_raises_if_donor_too_small PASSED [ 19%]
+tests/test_sampling.py::test_balanced_donor_sample_deterministic_given_seed PASSED [ 22%]
+tests/test_sampling.py::test_stratified_cell_subsample_keeps_all_donors PASSED [ 25%]
+tests/test_sampling.py::test_stratified_cell_subsample_rejects_bad_fraction PASSED [ 29%]
+tests/test_sampling.py::test_donor_subset_size_and_no_replacement PASSED [ 32%]
+tests/test_sampling.py::test_donor_subset_raises_if_too_large PASSED     [ 35%]
+tests/test_sampling.py::test_leave_one_donor_out_folds_cover_every_donor PASSED [ 38%]
+tests/test_sampling.py::test_resolve_balanced_n_uses_min_of_max_and_smallest_donor PASSED [ 41%]
+tests/test_sampling.py::test_resolve_balanced_n_raises_below_minimum PASSED [ 45%]
+tests/test_sampling.py::test_cells_per_donor_ignores_unused_categories_after_subsetting PASSED [ 48%]
+tests/test_sampling.py::test_resolve_balanced_n_handles_leftover_categorical_donor PASSED [ 51%]
+tests/test_sampling.py::test_balanced_donor_sample_handles_leftover_categorical_donor PASSED [ 54%]
+tests/test_smoke_grn.py::test_validate_grn_output_accepts_well_formed_result PASSED [ 58%]
+tests/test_smoke_grn.py::test_validate_grn_output_rejects_empty_result PASSED [ 61%]
+tests/test_smoke_grn.py::test_validate_grn_output_rejects_missing_columns PASSED [ 64%]
+tests/test_smoke_grn.py::test_top_k_edges_truncates_sorted_input PASSED  [ 67%]
+tests/test_smoke_grn.py::test_top_k_edges_warns_when_k_exceeds_available PASSED [ 70%]
+tests/test_smoke_grn.py::test_edge_key_format PASSED                     [ 74%]
+tests/test_smoke_grn.py::test_grnboost2_end_to_end_smoke PASSED          [ 77%]
+tests/test_stability.py::test_selection_frequency_basic PASSED           [ 80%]
+tests/test_stability.py::test_selection_frequency_empty_runs PASSED      [ 83%]
+tests/test_stability.py::test_combine_stability_scores_delta_and_tstab PASSED [ 87%]
+tests/test_stability.py::test_combine_stability_scores_unions_edges_across_schemes PASSED [ 90%]
+tests/test_stability.py::test_high_delta_edges_threshold PASSED          [ 93%]
+tests/test_stability.py::test_high_joint_stability_edges_threshold PASSED [ 96%]
+tests/test_stability.py::test_sha256_file_checksum_matches_known_content PASSED [100%]
+
+============================= 31 passed in 7.79s ==============================

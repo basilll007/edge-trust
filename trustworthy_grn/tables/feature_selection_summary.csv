@@ -1,0 +1,2 @@
+original_n_genes,n_hvgs_target,n_hvgs_actual,n_tf_reference,n_measured_tfs,n_final_features,n_duplicate_var_names,tf_reference_source
+15701,1500,1500,1892,1385,2738,0,"Aertslab cisTarget resources allTFs_hg38.txt, a curated human transcription-factor list derived from Lambert et al. 2018 'The Human Transcription Factors' (Cell 172:650-665, doi:10.1016/j.cell.2018.01.029), widely used as the TF universe for SCENIC/GRNBoost2-style pipelines. Downloaded fresh at pipeline run time; see references/source_manifest.csv."

@@ -1,0 +1,15 @@
+2026-07-30 14:33:54 | INFO    | 07_summarize_results | === START 07_summarize_results ===
+2026-07-30 14:33:54 | INFO    | 07_summarize_results | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 14:33:54 | INFO    | 07_summarize_results | Log file: logs\20260730T143354_07_summarize_results.log
+2026-07-30 14:33:56 | INFO    | trustworthy_grn.plotting | Saved figure: F:\edge-trust\trustworthy_grn\figures\stability\s_cell_vs_s_rep.{png,pdf}
+2026-07-30 14:33:57 | INFO    | trustworthy_grn.plotting | Saved figure: F:\edge-trust\trustworthy_grn\figures\stability\delta_distribution.{png,pdf}
+2026-07-30 14:33:58 | INFO    | trustworthy_grn.plotting | Saved figure: F:\edge-trust\trustworthy_grn\figures\stability\s_algo_vs_s_cell.{png,pdf}
+2026-07-30 14:33:58 | INFO    | trustworthy_grn.plotting | Saved figure: F:\edge-trust\trustworthy_grn\figures\stability\recurrent_edges_by_threshold.{png,pdf}
+2026-07-30 14:33:59 | INFO    | trustworthy_grn.plotting | Saved figure: F:\edge-trust\trustworthy_grn\figures\stability\stability_scheme_comparison.{png,pdf}
+2026-07-30 14:33:59 | INFO    | 07_summarize_results | Saved 5 required stability figures to F:\edge-trust\trustworthy_grn\figures\stability
+2026-07-30 14:34:00 | INFO    | trustworthy_grn.plotting | Saved figure: F:\edge-trust\trustworthy_grn\figures\stability\trusted_subnetwork.{png,pdf}
+2026-07-30 14:34:00 | INFO    | 07_summarize_results | Saved exploratory jointly-stable subnetwork figure with 25 edges.
+2026-07-30 14:34:00 | INFO    | 07_summarize_results | Wrote F:\edge-trust\trustworthy_grn\reports\initial_analysis.md
+2026-07-30 14:34:00 | INFO    | 07_summarize_results | Current RSS memory: 191.9 MB
+2026-07-30 14:34:00 | INFO    | 07_summarize_results | Elapsed runtime: 5.78 s
+2026-07-30 14:34:00 | INFO    | 07_summarize_results | === END 07_summarize_results ===

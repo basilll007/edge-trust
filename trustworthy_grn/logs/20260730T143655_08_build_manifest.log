@@ -1,0 +1,8 @@
+2026-07-30 14:36:55 | INFO    | 08_build_manifest | === START 08_build_manifest ===
+2026-07-30 14:36:55 | INFO    | 08_build_manifest | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 14:36:55 | INFO    | 08_build_manifest | Log file: logs\20260730T143655_08_build_manifest.log
+2026-07-30 14:36:56 | INFO    | trustworthy_grn.manifests | Manifest updated: F:\edge-trust\trustworthy_grn\results\manifests\run_manifest.json (114 artifacts total)
+2026-07-30 14:36:56 | INFO    | 08_build_manifest | Recorded 114 artifacts in manifest.
+2026-07-30 14:36:56 | INFO    | 08_build_manifest | Current RSS memory: 28.7 MB
+2026-07-30 14:36:56 | INFO    | 08_build_manifest | Elapsed runtime: 0.69 s
+2026-07-30 14:36:56 | INFO    | 08_build_manifest | === END 08_build_manifest ===

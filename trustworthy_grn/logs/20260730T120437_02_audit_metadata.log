@@ -1,0 +1,13 @@
+2026-07-30 12:04:37 | INFO    | 02_audit_metadata | === START 02_audit_metadata ===
+2026-07-30 12:04:37 | INFO    | 02_audit_metadata | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 12:04:37 | INFO    | 02_audit_metadata | Log file: logs\20260730T120437_02_audit_metadata.log
+2026-07-30 12:04:37 | INFO    | 02_audit_metadata | Loading raw dataset from F:\edge-trust\trustworthy_grn\data\raw\kang_2018_original.h5ad
+2026-07-30 12:04:37 | INFO    | 02_audit_metadata | Loaded adata.shape=(24673, 15706)
+2026-07-30 12:04:37 | INFO    | trustworthy_grn.preprocessing | Expression-state diagnostics: {'state': 'raw_counts', 'is_integer_like': True, 'min_val': 0.0, 'max_val': 1668.0, 'row_sum_cv': 0.5635598301887512, 'has_raw_layer': False, 'layers': [None]}
+2026-07-30 12:04:37 | INFO    | trustworthy_grn.metadata | Metadata audit: donor_col=replicate condition_col=label celltype_col=cell_type batch_col=None
+2026-07-30 12:04:37 | INFO    | trustworthy_grn.plotting | Saved figure: F:\edge-trust\trustworthy_grn\figures\metadata\donor_by_condition_heatmap.{png,pdf}
+2026-07-30 12:04:38 | INFO    | trustworthy_grn.plotting | Saved figure: F:\edge-trust\trustworthy_grn\figures\metadata\donor_by_celltype_heatmap.{png,pdf}
+2026-07-30 12:04:38 | INFO    | 02_audit_metadata | Wrote data audit report to F:\edge-trust\trustworthy_grn\reports\data_audit.md
+2026-07-30 12:04:38 | INFO    | 02_audit_metadata | Current RSS memory: 390.9 MB
+2026-07-30 12:04:38 | INFO    | 02_audit_metadata | Elapsed runtime: 1.29 s
+2026-07-30 12:04:38 | INFO    | 02_audit_metadata | === END 02_audit_metadata ===

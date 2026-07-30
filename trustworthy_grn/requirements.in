@@ -1,0 +1,30 @@
+# Top-level dependencies for trustworthy_grn.
+# Pinned, fully-resolved versions are recorded in requirements.lock after installation.
+anndata
+scanpy
+pertpy
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+pyarrow
+pyyaml
+requests
+tqdm
+networkx
+dask
+distributed
+decoupler
+omnipath
+pytest
+ruff
+jupyter
+ipykernel
+psutil
+tabulate
+# arboreto is installed separately from GitHub if the PyPI release is
+# incompatible with the installed dask/distributed versions (see
+# reports/environment_report.md and logs/environment_repair.log).
+arboreto

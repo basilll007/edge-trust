@@ -1,0 +1,5 @@
+2026-07-30 12:03:36 | INFO    | 02_audit_metadata | === START 02_audit_metadata ===
+2026-07-30 12:03:36 | INFO    | 02_audit_metadata | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 12:03:36 | INFO    | 02_audit_metadata | Log file: logs\20260730T120336_02_audit_metadata.log
+2026-07-30 12:03:36 | INFO    | 02_audit_metadata | Loading raw dataset from F:\edge-trust\trustworthy_grn\data\raw\kang_2018_original.h5ad
+2026-07-30 12:03:37 | INFO    | 02_audit_metadata | Loaded adata.shape=(24673, 15706)

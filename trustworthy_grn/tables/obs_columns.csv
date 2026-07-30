@@ -1,0 +1,13 @@
+column,dtype,n_unique,example_values,is_donor_guess,is_condition_guess,is_celltype_guess,is_batch_guess
+nCount_RNA,float64,3667,"3017.0, 2481.0, 703.0, 3420.0, 3158.0",False,False,False,False
+nFeature_RNA,int32,1251,"877, 713, 337, 850, 1111",False,False,False,False
+tsne1,float64,24673,"-27.6403728343912, -27.4936458839978, -10.4681940980147, -24.3679974111624, 27.9521697403372",False,False,False,False
+tsne2,float64,24673,"14.9666293340935, 28.9248851440496, -5.98438948042782, 20.4292847674974, 24.1597381598606",False,False,False,False
+label,category,2,"ctrl, stim",False,True,False,False
+cluster,int32,10,"9, 3, 4, 5, 7",False,False,False,False
+cell_type,category,8,"CD14+ Monocytes, CD4 T cells, Dendritic cells, NK cells, CD8 T cells",False,False,True,False
+replicate,category,8,"patient_1016, patient_1256, patient_1488, patient_1039, patient_1015",True,False,False,False
+nCount_SCT,float64,1302,"1704.0, 1614.0, 908.0, 1738.0, 1857.0",False,False,False,False
+nFeature_SCT,int32,965,"711, 662, 337, 653, 928",False,False,False,False
+integrated_snn_res.0.4,category,13,"1, 6, 12, 2, 0",False,False,False,False
+seurat_clusters,category,13,"1, 6, 12, 2, 0",False,False,False,False

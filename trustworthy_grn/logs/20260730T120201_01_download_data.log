@@ -1,0 +1,12 @@
+2026-07-30 12:02:01 | INFO    | 01_download_data | === START 01_download_data ===
+2026-07-30 12:02:01 | INFO    | 01_download_data | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 12:02:01 | INFO    | 01_download_data | Log file: logs\20260730T120201_01_download_data.log
+2026-07-30 12:02:09 | INFO    | 01_download_data | Attempting primary download route: pertpy.data.kang_2018()
+2026-07-30 12:02:11 | INFO    | 01_download_data | pertpy route succeeded: adata.shape=(24673, 15706)
+2026-07-30 12:02:11 | INFO    | 01_download_data | Saved unmodified downloaded object to F:\edge-trust\trustworthy_grn\data\raw\kang_2018_original.h5ad
+2026-07-30 12:02:11 | INFO    | 01_download_data | Wrote dataset manifest to F:\edge-trust\trustworthy_grn\data\manifests\kang_2018_manifest.json
+2026-07-30 12:02:11 | INFO    | 01_download_data | Dataset shape: (24673, 15706)
+2026-07-30 12:02:11 | INFO    | 01_download_data | obs columns: ['nCount_RNA', 'nFeature_RNA', 'tsne1', 'tsne2', 'label', 'cluster', 'cell_type', 'replicate', 'nCount_SCT', 'nFeature_SCT', 'integrated_snn_res.0.4', 'seurat_clusters']
+2026-07-30 12:02:11 | INFO    | 01_download_data | Current RSS memory: 548.7 MB
+2026-07-30 12:02:11 | INFO    | 01_download_data | Elapsed runtime: 10.43 s
+2026-07-30 12:02:11 | INFO    | 01_download_data | === END 01_download_data ===
