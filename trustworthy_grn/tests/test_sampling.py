@@ -13,6 +13,7 @@ from trustworthy_grn.sampling import (
     cells_per_donor,
     donor_subset,
     leave_one_donor_out_folds,
+    pooled_cell_subsample,
     resolve_balanced_n,
     stratified_cell_subsample,
 )
@@ -58,6 +59,39 @@ def test_stratified_cell_subsample_rejects_bad_fraction():
     obs = _obs({"d1": 10})
     with pytest.raises(ValueError):
         stratified_cell_subsample(obs, "donor", fraction=1.5, seed=1)
+
+
+def test_pooled_cell_subsample_ignores_donor_identity():
+    # Correctness-gate regression test: S_cell must come from donor-agnostic
+    # pooled subsampling, not per-donor-stratified subsampling. A pooled draw
+    # is NOT guaranteed to preserve each donor's exact fraction -- across many
+    # seeds, per-donor retained fractions should vary (unlike the stratified
+    # function, which forces an identical fraction every time).
+    obs = _obs({"d1": 900, "d2": 100})
+    fractions_d1 = []
+    for seed in range(30):
+        idx = pooled_cell_subsample(obs, fraction=0.5, seed=seed)
+        sampled = obs.loc[idx]
+        n_d1 = int((sampled["donor"] == "d1").sum())
+        fractions_d1.append(n_d1 / 900)
+    assert len(set(round(f, 3) for f in fractions_d1)) > 1, (
+        "pooled_cell_subsample produced an identical d1 retention fraction across "
+        "all seeds -- it should not be donor-stratified"
+    )
+
+
+def test_pooled_cell_subsample_total_size_and_determinism():
+    obs = _obs({"d1": 100, "d2": 100})
+    idx = pooled_cell_subsample(obs, fraction=0.8, seed=3)
+    assert len(idx) == 160
+    idx_again = pooled_cell_subsample(obs, fraction=0.8, seed=3)
+    assert set(idx) == set(idx_again)
+
+
+def test_pooled_cell_subsample_rejects_bad_fraction():
+    obs = _obs({"d1": 10})
+    with pytest.raises(ValueError):
+        pooled_cell_subsample(obs, fraction=0.0, seed=1)
 
 
 def test_donor_subset_size_and_no_replacement():

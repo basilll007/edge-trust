@@ -137,13 +137,27 @@ Muller-Dott et al. (2023) [`muller-dott2023collectri`] introduce CollecTRI,
 a literature-curated, mechanism-annotated collection of TF-target
 interactions (an expansion of the earlier DoRothEA resource) accessed here
 via `decoupler`/`omnipath` [`badia-i-mompel2022decoupler`,
-`turei2021omnipath`]. Per the protocol, CollecTRI is used in this pilot
-*only* as a clearly labeled exploratory annotation (`supported` /
-`not_found_in_reference` / `unevaluable`), never mixed into `T_stab`, and
-never used to infer activation/repression sign from GRNBoost2's unsigned
-importance -- CollecTRI's own sign/mechanism annotations are a separate
-piece of information from GRNBoost2's importance, and the two must not be
-conflated.
+`turei2021omnipath`]. Per the protocol, CollecTRI is used *only* as a
+clearly labeled held-out annotation (`supported` / `contradicted` /
+`not_found_in_reference` / `unevaluable`; see item 8), never mixed into
+`T_stab`, and never used to infer activation/repression sign from
+GRNBoost2's unsigned importance -- CollecTRI's own sign/mechanism
+annotations are a separate piece of information from GRNBoost2's
+importance, and the two must not be conflated.
+
+A second, independent reference -- KnockTF (Feng et al. 2020
+[`feng2020knocktf`]), a curated database of TF knockdown/knockout
+differential-expression profiles, accessed via a public Harmonizome bulk
+mirror -- is used in `scripts/09_held_out_evaluation.py` as a supplementary
+check, "if feasible" per the protocol. KnockTF is genuinely orthogonal
+evidence to CollecTRI in kind, not just in coverage: CollecTRI captures
+literature-curated, largely *direct* regulatory claims, while KnockTF
+captures *functional* perturbation effects that may be direct or indirect
+(a knockdown can shift a gene's expression through a downstream cascade
+without the knocked-down TF binding its promoter). Agreement between the
+two is therefore stronger evidence than either alone; disagreement does not
+imply either is wrong, since they are measuring related but distinct
+things.
 
 ## 8. Why absence from a reference database is not proof that an edge is false
 
@@ -158,10 +172,15 @@ therefore reflect (a) a genuinely spurious inference, (b) a real but
 understudied regulatory relationship, or (c) a relationship real only in
 the specific cell state studied here (IFN-beta-stimulated CD14 monocytes)
 that the literature has not yet captured. This is why
-`trustworthy_grn.evaluation.annotate_with_collectri()` uses the three-way
-label `supported` / `not_found_in_reference` / `unevaluable` and the
-codebase and reports never describe a `not_found_in_reference` edge as
-"false" or "refuted."
+`trustworthy_grn.evaluation.tag_edge_support()` uses the four-way label
+`supported` / `contradicted` / `not_found_in_reference` / `unevaluable`,
+and the codebase and reports never describe a `not_found_in_reference` edge
+as "false" or "refuted." Note that `contradicted` is deliberately a
+*narrower and weaker* claim than "false" too: it fires only when the
+reference has directional evidence for the reverse pair (target -> TF) and
+no evidence for the forward pair -- it does not mean the forward edge was
+specifically tested and refuted, since most curated databases do not record
+negative results (interactions explicitly tested and found absent) at all.
 
 ## 9. State confounding in GRN inference
 
@@ -190,14 +209,24 @@ reference database (e.g., degree-preserving edge permutation, or resampling
 random TF-target pairs matched on the same marginal TF and target
 frequencies as the observed top-k set), rather than a naive uniform-random
 pairing that would systematically understate the null enrichment rate for
-highly connected hub TFs. **This pilot stage does not run such an
-enrichment test** -- CollecTRI is used only for descriptive, exploratory
-annotation as specified in the protocol -- but a degree-preserving
-permutation null is the recommended design for the confirmatory follow-up
-described in `reports/initial_analysis.md` and `reports/run_summary.md`,
-and must be pre-registered (its threshold decided before looking at the
-CollecTRI overlap) to avoid the circularity of tuning thresholds against the
-same reference used for evaluation (see `reports/limitations.md`).
+highly connected hub TFs.
+
+**This design is now implemented** in `scripts/09_held_out_evaluation.py` /
+`trustworthy_grn.evaluation.degree_preserving_null()`: a configuration-model-
+style double-edge-swap randomization that exactly preserves every TF's
+out-degree and every target's in-degree, restricted to the baseline
+GRNBoost2 candidate universe (155,477 scored pairs) so the null never
+proposes a TF-target combination that was never actually scored. Each
+selection strategy's top-`k` network gets its own null distribution (200
+replicates per strategy x k, a documented pilot-scale reduction from the
+1000-replicate protocol default for compute tractability -- see
+`reports/run_summary.md`), and enrichment/empirical-p-value are reported
+against that strategy-and-k-specific null, not a single shared null. The
+evaluation was run *after* all stability scores were finalized, using a
+pre-specified k-grid (the same `evaluation_k` used throughout the pilot)
+and pre-specified strategies (naive importance, S_cell, S_rep, T_stab) --
+no threshold was chosen by looking at the CollecTRI/KnockTF overlap first,
+which is what avoids the circularity flagged in `reports/limitations.md`.
 
 ## Note on scope
 

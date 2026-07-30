@@ -1,0 +1,356 @@
+2026-07-30 16:14:39 | INFO    | 06_pilot_stability | === START 06_pilot_stability ===
+2026-07-30 16:14:39 | INFO    | 06_pilot_stability | Python: 3.12.4 | Platform: Windows-11-10.0.26200-SP0
+2026-07-30 16:14:39 | INFO    | 06_pilot_stability | Log file: logs\20260730T161439_06_pilot_stability.log
+2026-07-30 16:14:39 | INFO    | trustworthy_grn.metadata | Metadata audit: donor_col=replicate condition_col=None celltype_col=cluster batch_col=None
+2026-07-30 16:14:41 | INFO    | distributed.http.proxy | To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+2026-07-30 16:14:41 | INFO    | distributed.scheduler | State start
+2026-07-30 16:14:41 | INFO    | distributed.scheduler |   Scheduler at:     tcp://127.0.0.1:55736
+2026-07-30 16:14:41 | INFO    | distributed.scheduler |   dashboard at:  http://127.0.0.1:8787/status
+2026-07-30 16:14:41 | INFO    | distributed.scheduler | Registering Worker plugin shuffle
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55744'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55748'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55740'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55761'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55763'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55752'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55756'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55742'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55750'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55754'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55759'
+2026-07-30 16:14:41 | INFO    | distributed.nanny |         Start Nanny at: 'tcp://127.0.0.1:55746'
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55781 name: 11
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55781
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55791
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55786 name: 8
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55786
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55797
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55787 name: 5
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55787
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55801
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55793 name: 9
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55793
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55804
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55795 name: 2
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55795
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55807
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55802 name: 1
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55802
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55810
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55805 name: 4
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55805
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55813
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55808 name: 7
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55808
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55816
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55811 name: 3
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55811
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55819
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55814 name: 6
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55814
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55822
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55817 name: 0
+2026-07-30 16:14:46 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55817
+2026-07-30 16:14:46 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55824
+2026-07-30 16:14:47 | INFO    | distributed.scheduler | Register worker addr: tcp://127.0.0.1:55826 name: 10
+2026-07-30 16:14:47 | INFO    | distributed.scheduler | Starting worker compute stream, tcp://127.0.0.1:55826
+2026-07-30 16:14:47 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55828
+2026-07-30 16:14:47 | INFO    | distributed.scheduler | Receive client connection: Client-b1606298-8c5b-11f1-8280-b882f2f75c10
+2026-07-30 16:14:47 | INFO    | distributed.core | Starting established connection to tcp://127.0.0.1:55829
+2026-07-30 16:14:47 | INFO    | trustworthy_grn.grn | Started local Dask cluster: http://127.0.0.1:8787/status
+2026-07-30 16:14:47 | INFO    | 06_pilot_stability | Run already exists, skipping compute: F:\edge-trust\trustworthy_grn\results\stability\algorithmic\run_seed493.parquet
+2026-07-30 16:14:47 | INFO    | 06_pilot_stability | Run already exists, skipping compute: F:\edge-trust\trustworthy_grn\results\stability\algorithmic\run_seed494.parquet
+2026-07-30 16:14:47 | INFO    | 06_pilot_stability | Run already exists, skipping compute: F:\edge-trust\trustworthy_grn\results\stability\algorithmic\run_seed495.parquet
+2026-07-30 16:14:47 | INFO    | 06_pilot_stability | Run already exists, skipping compute: F:\edge-trust\trustworthy_grn\results\stability\algorithmic\run_seed496.parquet
+2026-07-30 16:14:47 | INFO    | 06_pilot_stability | Run already exists, skipping compute: F:\edge-trust\trustworthy_grn\results\stability\algorithmic\run_seed497.parquet
+F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\client.py:3429: UserWarning: Sending large graph of size 23.12 MiB.
+This may cause some slowdown.
+Consider loading the data with Dask directly
+ or using futures or delayed objects to embed the data into the graph without repetition.
+See also https://docs.dask.org/en/stable/best-practices.html#load-data-with-dask for more information.
+  warnings.warn(
+preparing dask client
+parsing input
+creating dask graph
+12 partitions
+computing dask graph
+not shutting down client, client was created externally
+finished
+2026-07-30 16:17:47 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=150268, n_edges_after_selfloop_removal=150268, runtime_seconds=177.24842429161072, seed=1000, n_workers=12)
+2026-07-30 16:17:47 | INFO    | 06_pilot_stability | cell_subsample_00: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=150268, n_edges_after_selfloop_removal=150268, runtime_seconds=177.24842429161072, seed=1000, n_workers=12) (180.4s) -> F:\edge-trust\trustworthy_grn\results\stability\cell_subsampling\run_00_seed1000.parquet
+F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\client.py:3429: UserWarning: Sending large graph of size 23.12 MiB.
+This may cause some slowdown.
+Consider loading the data with Dask directly
+ or using futures or delayed objects to embed the data into the graph without repetition.
+See also https://docs.dask.org/en/stable/best-practices.html#load-data-with-dask for more information.
+  warnings.warn(
+preparing dask client
+parsing input
+creating dask graph
+12 partitions
+computing dask graph
+not shutting down client, client was created externally
+finished
+2026-07-30 16:20:46 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=148378, n_edges_after_selfloop_removal=148378, runtime_seconds=178.40795493125916, seed=1001, n_workers=12)
+2026-07-30 16:20:46 | INFO    | 06_pilot_stability | cell_subsample_01: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=148378, n_edges_after_selfloop_removal=148378, runtime_seconds=178.40795493125916, seed=1001, n_workers=12) (178.5s) -> F:\edge-trust\trustworthy_grn\results\stability\cell_subsampling\run_01_seed1001.parquet
+F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\client.py:3429: UserWarning: Sending large graph of size 23.12 MiB.
+This may cause some slowdown.
+Consider loading the data with Dask directly
+ or using futures or delayed objects to embed the data into the graph without repetition.
+See also https://docs.dask.org/en/stable/best-practices.html#load-data-with-dask for more information.
+  warnings.warn(
+preparing dask client
+parsing input
+creating dask graph
+12 partitions
+computing dask graph
+not shutting down client, client was created externally
+finished
+2026-07-30 16:23:37 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=150117, n_edges_after_selfloop_removal=150117, runtime_seconds=170.8960349559784, seed=1002, n_workers=12)
+2026-07-30 16:23:37 | INFO    | 06_pilot_stability | cell_subsample_02: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=150117, n_edges_after_selfloop_removal=150117, runtime_seconds=170.8960349559784, seed=1002, n_workers=12) (171.0s) -> F:\edge-trust\trustworthy_grn\results\stability\cell_subsampling\run_02_seed1002.parquet
+F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\client.py:3429: UserWarning: Sending large graph of size 23.12 MiB.
+This may cause some slowdown.
+Consider loading the data with Dask directly
+ or using futures or delayed objects to embed the data into the graph without repetition.
+See also https://docs.dask.org/en/stable/best-practices.html#load-data-with-dask for more information.
+  warnings.warn(
+preparing dask client
+parsing input
+creating dask graph
+12 partitions
+computing dask graph
+not shutting down client, client was created externally
+finished
+2026-07-30 16:26:31 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=149236, n_edges_after_selfloop_removal=149236, runtime_seconds=174.05454993247986, seed=1003, n_workers=12)
+2026-07-30 16:26:31 | INFO    | 06_pilot_stability | cell_subsample_03: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=149236, n_edges_after_selfloop_removal=149236, runtime_seconds=174.05454993247986, seed=1003, n_workers=12) (174.1s) -> F:\edge-trust\trustworthy_grn\results\stability\cell_subsampling\run_03_seed1003.parquet
+F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\client.py:3429: UserWarning: Sending large graph of size 23.12 MiB.
+This may cause some slowdown.
+Consider loading the data with Dask directly
+ or using futures or delayed objects to embed the data into the graph without repetition.
+See also https://docs.dask.org/en/stable/best-practices.html#load-data-with-dask for more information.
+  warnings.warn(
+preparing dask client
+parsing input
+creating dask graph
+12 partitions
+computing dask graph
+not shutting down client, client was created externally
+finished
+2026-07-30 16:29:36 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=149921, n_edges_after_selfloop_removal=149921, runtime_seconds=184.58679699897766, seed=1004, n_workers=12)
+2026-07-30 16:29:36 | INFO    | 06_pilot_stability | cell_subsample_04: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=149921, n_edges_after_selfloop_removal=149921, runtime_seconds=184.58679699897766, seed=1004, n_workers=12) (184.7s) -> F:\edge-trust\trustworthy_grn\results\stability\cell_subsampling\run_04_seed1004.parquet
+F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\client.py:3429: UserWarning: Sending large graph of size 23.12 MiB.
+This may cause some slowdown.
+Consider loading the data with Dask directly
+ or using futures or delayed objects to embed the data into the graph without repetition.
+See also https://docs.dask.org/en/stable/best-practices.html#load-data-with-dask for more information.
+  warnings.warn(
+preparing dask client
+parsing input
+creating dask graph
+12 partitions
+computing dask graph
+not shutting down client, client was created externally
+finished
+2026-07-30 16:32:29 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=149367, n_edges_after_selfloop_removal=149367, runtime_seconds=173.7355055809021, seed=1005, n_workers=12)
+2026-07-30 16:32:29 | INFO    | 06_pilot_stability | cell_subsample_05: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=149367, n_edges_after_selfloop_removal=149367, runtime_seconds=173.7355055809021, seed=1005, n_workers=12) (173.8s) -> F:\edge-trust\trustworthy_grn\results\stability\cell_subsampling\run_05_seed1005.parquet
+F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\client.py:3429: UserWarning: Sending large graph of size 23.12 MiB.
+This may cause some slowdown.
+Consider loading the data with Dask directly
+ or using futures or delayed objects to embed the data into the graph without repetition.
+See also https://docs.dask.org/en/stable/best-practices.html#load-data-with-dask for more information.
+  warnings.warn(
+preparing dask client
+parsing input
+creating dask graph
+12 partitions
+computing dask graph
+not shutting down client, client was created externally
+finished
+2026-07-30 16:35:24 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=148062, n_edges_after_selfloop_removal=148062, runtime_seconds=174.60411858558655, seed=1006, n_workers=12)
+2026-07-30 16:35:24 | INFO    | 06_pilot_stability | cell_subsample_06: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=148062, n_edges_after_selfloop_removal=148062, runtime_seconds=174.60411858558655, seed=1006, n_workers=12) (174.8s) -> F:\edge-trust\trustworthy_grn\results\stability\cell_subsampling\run_06_seed1006.parquet
+F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\client.py:3429: UserWarning: Sending large graph of size 23.12 MiB.
+This may cause some slowdown.
+Consider loading the data with Dask directly
+ or using futures or delayed objects to embed the data into the graph without repetition.
+See also https://docs.dask.org/en/stable/best-practices.html#load-data-with-dask for more information.
+  warnings.warn(
+preparing dask client
+parsing input
+creating dask graph
+12 partitions
+computing dask graph
+not shutting down client, client was created externally
+finished
+2026-07-30 16:38:16 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=149633, n_edges_after_selfloop_removal=149633, runtime_seconds=172.20120072364807, seed=1007, n_workers=12)
+2026-07-30 16:38:17 | INFO    | 06_pilot_stability | cell_subsample_07: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=149633, n_edges_after_selfloop_removal=149633, runtime_seconds=172.20120072364807, seed=1007, n_workers=12) (172.3s) -> F:\edge-trust\trustworthy_grn\results\stability\cell_subsampling\run_07_seed1007.parquet
+F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\client.py:3429: UserWarning: Sending large graph of size 23.12 MiB.
+This may cause some slowdown.
+Consider loading the data with Dask directly
+ or using futures or delayed objects to embed the data into the graph without repetition.
+See also https://docs.dask.org/en/stable/best-practices.html#load-data-with-dask for more information.
+  warnings.warn(
+preparing dask client
+parsing input
+creating dask graph
+12 partitions
+computing dask graph
+not shutting down client, client was created externally
+finished
+2026-07-30 16:41:17 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=150548, n_edges_after_selfloop_removal=150548, runtime_seconds=180.19094324111938, seed=1008, n_workers=12)
+2026-07-30 16:41:17 | INFO    | 06_pilot_stability | cell_subsample_08: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=150548, n_edges_after_selfloop_removal=150548, runtime_seconds=180.19094324111938, seed=1008, n_workers=12) (180.3s) -> F:\edge-trust\trustworthy_grn\results\stability\cell_subsampling\run_08_seed1008.parquet
+F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\client.py:3429: UserWarning: Sending large graph of size 23.12 MiB.
+This may cause some slowdown.
+Consider loading the data with Dask directly
+ or using futures or delayed objects to embed the data into the graph without repetition.
+See also https://docs.dask.org/en/stable/best-practices.html#load-data-with-dask for more information.
+  warnings.warn(
+preparing dask client
+parsing input
+creating dask graph
+12 partitions
+computing dask graph
+not shutting down client, client was created externally
+finished
+2026-07-30 16:44:20 | INFO    | trustworthy_grn.grn | GRNBoost2 run complete: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=149762, n_edges_after_selfloop_removal=149762, runtime_seconds=183.36783695220947, seed=1009, n_workers=12)
+2026-07-30 16:44:20 | INFO    | 06_pilot_stability | cell_subsample_09: GRNRunDiagnostics(n_cells=1050, n_genes=2738, n_tfs=1385, n_edges_raw=149762, n_edges_after_selfloop_removal=149762, runtime_seconds=183.36783695220947, seed=1009, n_workers=12) (183.5s) -> F:\edge-trust\trustworthy_grn\results\stability\cell_subsampling\run_09_seed1009.parquet
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove client Client-b1606298-8c5b-11f1-8280-b882f2f75c10
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55829; closing.
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove client Client-b1606298-8c5b-11f1-8280-b882f2f75c10
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Close client connection: Client-b1606298-8c5b-11f1-8280-b882f2f75c10
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Retire worker addresses (stimulus_id='retire-workers-1785447861.0514612') (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11)
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55740'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55742'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55744'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55746'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55748'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55750'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55752'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55754'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55756'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55759'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55761'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Closing Nanny at 'tcp://127.0.0.1:55763'. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.nanny | Nanny asking worker to close. Reason: nanny-close
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55816; closing.
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55797; closing.
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55824; closing.
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55813; closing.
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55801; closing.
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55807; closing.
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55810; closing.
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55819; closing.
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55822; closing.
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55808 name: 7 (stimulus_id='handle-worker-cleanup-1785447861.071057')
+2026-07-30 16:44:21,069 - distributed.worker - ERROR - Failed to communicate with scheduler during heartbeat.
+Traceback (most recent call last):
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\comm\tcp.py", line 226, in read
+    frames_nosplit_nbytes_bin = await stream.read_bytes(fmt_size)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\worker.py", line 1165, in heartbeat
+    response = await retry_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\utils_comm.py", line 420, in retry_operation
+    return await retry(
+           ^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\utils_comm.py", line 399, in retry
+    return await coro()
+           ^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\core.py", line 1212, in send_recv_from_rpc
+    return await send_recv(comm=comm, op=key, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\core.py", line 982, in send_recv
+    response = await comm.read(deserializers=deserializers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\comm\tcp.py", line 237, in read
+    convert_stream_closed_error(self, e)
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\comm\tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) ConnectionPool.heartbeat_worker local=tcp://127.0.0.1:55842 remote=tcp://127.0.0.1:55736>: Stream is closed
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55786 name: 8 (stimulus_id='handle-worker-cleanup-1785447861.0719051')
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55817 name: 0 (stimulus_id='handle-worker-cleanup-1785447861.0727255')
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55805 name: 4 (stimulus_id='handle-worker-cleanup-1785447861.0736887')
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55787 name: 5 (stimulus_id='handle-worker-cleanup-1785447861.0743315')
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55795 name: 2 (stimulus_id='handle-worker-cleanup-1785447861.0750442')
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55802 name: 1 (stimulus_id='handle-worker-cleanup-1785447861.0756512')
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55811 name: 3 (stimulus_id='handle-worker-cleanup-1785447861.0762842')
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55814 name: 6 (stimulus_id='handle-worker-cleanup-1785447861.0768368')
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55791; closing.
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55828; closing.
+2026-07-30 16:44:21 | INFO    | distributed.core | Received 'close-stream' from tcp://127.0.0.1:55804; closing.
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55781 name: 11 (stimulus_id='handle-worker-cleanup-1785447861.0909796')
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55826 name: 10 (stimulus_id='handle-worker-cleanup-1785447861.0922203')
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Remove worker addr: tcp://127.0.0.1:55793 name: 9 (stimulus_id='handle-worker-cleanup-1785447861.092946')
+2026-07-30 16:44:21 | INFO    | distributed.scheduler | Lost all workers
+2026-07-30 16:44:21 | INFO    | distributed.batched | Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:55736 remote=tcp://127.0.0.1:55791>
+Traceback (most recent call last):
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\tornado\gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\comm\tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-07-30 16:44:21 | INFO    | distributed.batched | Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:55736 remote=tcp://127.0.0.1:55804>
+Traceback (most recent call last):
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\tornado\gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\comm\tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-07-30 16:44:21 | INFO    | distributed.batched | Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:55736 remote=tcp://127.0.0.1:55828>
+Traceback (most recent call last):
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\tornado\gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "F:\edge-trust\trustworthy_grn\.venv\Lib\site-packages\distributed\comm\tcp.py", line 263, in write
+    raise CommClosedError()
+distributed.comm.core.CommClosedError
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55750' closed.
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55744' closed.
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55759' closed.
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55756' closed.
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55763' closed.
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55752' closed.
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55742' closed.
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55761' closed.
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55754' closed.
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55746' closed.
+2026-07-30 16:44:22 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55740' closed.
+2026-07-30 16:44:23 | INFO    | distributed.nanny | Nanny at 'tcp://127.0.0.1:55748' closed.
+2026-07-30 16:44:23 | INFO    | distributed.scheduler | Closing scheduler. Reason: unknown
+2026-07-30 16:44:23 | INFO    | distributed.scheduler | Scheduler closing all comms
+2026-07-30 16:44:23 | INFO    | trustworthy_grn.grn | Closed Dask client and cluster.
+2026-07-30 16:45:28 | INFO    | trustworthy_grn.stability | Combined stability table: 62508 unique edges across algo/cell/rep schemes
+2026-07-30 16:45:39 | INFO    | trustworthy_grn.stability | Combined stability table: 9590 unique edges across algo/cell/rep schemes
+2026-07-30 16:45:56 | INFO    | trustworthy_grn.stability | Combined stability table: 16928 unique edges across algo/cell/rep schemes
+2026-07-30 16:46:32 | INFO    | trustworthy_grn.stability | Combined stability table: 35628 unique edges across algo/cell/rep schemes
+2026-07-30 16:47:36 | INFO    | trustworthy_grn.stability | Combined stability table: 62508 unique edges across algo/cell/rep schemes
+2026-07-30 16:47:36 | INFO    | 06_pilot_stability | Stability analysis complete: 5 algo runs, 10 cell-subsample runs, 28 donor-aware runs, 62508 unique edges evaluated.
+2026-07-30 16:47:36 | INFO    | 06_pilot_stability | Current RSS memory: 605.4 MB
+2026-07-30 16:47:36 | INFO    | 06_pilot_stability | Elapsed runtime: 1977.31 s
+2026-07-30 16:47:36 | INFO    | 06_pilot_stability | === END 06_pilot_stability ===

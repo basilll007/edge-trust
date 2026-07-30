@@ -36,7 +36,7 @@ algorithmic_seeds: [493, 494, 495, 496, 497]
 
 cell_subsample_runs: 10
 cell_subsample_fraction: 0.8
-cell_subsample_seed_start: 1000   # seeds 1000..1009, stratified by donor
+cell_subsample_seed_start: 1000   # seeds 1000..1009, donor-agnostic pooled sampling (see sampling.pooled_cell_subsample)
 
 donor_subset_runs: 20
 donor_subset_size: 6              # adapted automatically if fewer than 8 donors remain
@@ -49,3 +49,31 @@ evaluation_k: [500, 1000, 2500, 5000]
 
 # --- exploratory biological interpretation (NOT part of T_stab) --------------
 collectri_enabled: true
+
+# --- held-out biological-recovery evaluation (script 09) ---------------------
+# Tests whether stability-based edge selection (S_cell / S_rep / T_stab)
+# recovers more held-out biological support than naive GRNBoost2 importance
+# ranking, above a degree-preserving null. This is a SEPARATE, downstream
+# evaluation and never feeds back into S_algo/S_cell/S_rep/Delta/T_stab.
+held_out_evaluation:
+  collectri_organism: "human"
+  knocktf_enabled: true              # attempted "if feasible" per protocol; see reports/run_summary.md
+  knocktf_url: "https://maayanlab.cloud/static/hdfs/harmonizome/data/knocktf/gene_attribute_edges.txt.gz"
+  # Selection strategies compared at each k: naive (baseline importance),
+  # s_cell, s_rep, t_stab -- ranked by the named stability score, tie-broken
+  # by baseline GRNBoost2 importance (always defined), then edge key, for a
+  # fully deterministic top-k truncation at every k.
+  strategies: ["naive_importance", "s_cell", "s_rep", "t_stab"]
+  evaluation_k: [500, 1000, 2500, 5000]   # reuses the pilot's evaluation_k grid
+  # Degree-preserving null (configuration-model-style double edge swap on the
+  # baseline candidate universe). Protocol default is 1000 replicates; the
+  # pilot uses n_null_pilot for compute tractability (documented deviation,
+  # see reports/run_summary.md) -- an empirical benchmark on this project's
+  # real candidate universe (155,477 pairs) showed ~0.5-3.3s per null network
+  # at swap_multiplier=5, max_attempt_multiplier=150, so 200 replicates x 4
+  # strategies x 4 k values is tractable within a single working session.
+  n_null_protocol_default: 1000
+  n_null_pilot: 200
+  swap_multiplier: 5
+  max_attempt_multiplier: 150
+  null_seed_start: 5000

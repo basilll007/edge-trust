@@ -18,6 +18,7 @@ $stages = @(
     "scripts\05_baseline_grn.py",
     "scripts\06_pilot_stability.py",
     "scripts\07_summarize_results.py",
+    "scripts\09_held_out_evaluation.py",
     "scripts\08_build_manifest.py"
 )
 

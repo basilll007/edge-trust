@@ -45,13 +45,13 @@ QC filtering, mitochondrial-percentage computation (where MT genes were present)
 ## Pilot stability summary (by top-k)
 |    k |   n_edges_union |   median_S_algo |   median_S_cell |   median_S_rep |   median_Delta |   median_T_stab |   n_high_delta_edges_delta_ge_0.3 |   n_high_joint_stability_edges_tstab_ge_0.5 |
 |-----:|----------------:|----------------:|----------------:|---------------:|---------------:|----------------:|----------------------------------:|--------------------------------------------:|
-|  500 |            9637 |               0 |               0 |      0.0357143 |     -0.0357143 |               0 |                               205 |                                          14 |
-| 1000 |           16902 |               0 |               0 |      0.0357143 |     -0.0357143 |               0 |                               418 |                                          26 |
-| 2500 |           35621 |               0 |               0 |      0.0357143 |     -0.0357143 |               0 |                              1170 |                                         111 |
-| 5000 |           62494 |               0 |               0 |      0.0357143 |     -0.0357143 |               0 |                              2585 |                                         342 |
+|  500 |            9590 |               0 |               0 |      0.0357143 |     -0.0357143 |               0 |                               143 |                                          14 |
+| 1000 |           16928 |               0 |               0 |      0.0357143 |     -0.0357143 |               0 |                               372 |                                          27 |
+| 2500 |           35628 |               0 |               0 |      0.0357143 |     -0.0357143 |               0 |                              1130 |                                         119 |
+| 5000 |           62508 |               0 |               0 |      0.0357143 |     -0.0357143 |               0 |                              2525 |                                         372 |
 
 ## High-Delta (S_cell >> S_rep) edges: pseudoreplication-sensitive / donor-fragile candidates
-2585 edges found with Delta >= 0.3 at the pilot top_k. These edges LOOK stable under naive cell resampling but are fragile once donor identity is respected -- they are flagged as donor-fragile, NOT declared false.
+2525 edges found with Delta >= 0.3 at the pilot top_k. These edges LOOK stable under naive cell resampling but are fragile once donor identity is respected -- they are flagged as donor-fragile, NOT declared false.
 
 ## Major observations
 - See `figures/stability/s_cell_vs_s_rep.png` for the primary diagnostic scatter.

@@ -1,0 +1,12 @@
+{
+  "source": "decoupler.op.collectri (OmniPath-backed)",
+  "organism": "human",
+  "download_date": "2026-07-30T16:48:17",
+  "n_interactions": 42990,
+  "n_tfs": 1185,
+  "n_targets": 6675,
+  "saved_path": "F:\\edge-trust\\trustworthy_grn\\data\\external\\collectri_human.csv",
+  "sha256": "b7943544db28630a15f3607dec514fef8fda7f46de5584fe04749073b01bd169",
+  "license": "academic",
+  "used_for": "held-out, exploratory biological-recovery evaluation (not used to design or tune S_algo/S_cell/S_rep/T_stab)"
+}

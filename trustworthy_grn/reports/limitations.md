@@ -90,10 +90,47 @@ experiment").
 ## 10. Why absence from a regulatory reference is not evidence of a false edge
 
 Repeated for emphasis because it is easy to misread the outputs this way:
-`collectri_status == "not_found_in_reference"` means exactly that -- the
-edge was not found in this specific curated resource at this time -- and
-must not be interpreted as "this edge is false" or "this edge was refuted."
-Reference databases have well-documented, literature-driven coverage gaps
-(`reports/methodological_research.md`, item 8); a `T_stab`-stable edge
-absent from CollecTRI is a candidate for novel, understudied, or
-cell-state-specific regulation, not a discredited one.
+`*_status == "not_found_in_reference"` means exactly that -- the edge was
+not found in this specific curated/perturbational resource at this time --
+and must not be interpreted as "this edge is false" or "this edge was
+refuted." Reference databases have well-documented, literature-driven
+coverage gaps (`reports/methodological_research.md`, item 8); a
+`T_stab`-stable edge absent from CollecTRI or KnockTF is a candidate for
+novel, understudied, or cell-state-specific regulation, not a discredited
+one. `*_status == "contradicted"` is weaker still than "false": it means
+only the reverse pair has directional support, never that the forward edge
+was specifically tested and refuted (see `reports/methodological_research.md`, item 8).
+
+## 11. Held-out evaluation (script 09) has its own pilot-scale caveats
+
+- **Reduced null replicate count.** The degree-preserving null used 200
+  replicates per (strategy, k) combination rather than the protocol's
+  mentioned default of 1000, based on an empirical timing benchmark on this
+  project's real candidate universe (documented in `config/pilot.yaml` and
+  `reports/run_summary.md`). This bounds the empirical p-value's resolution
+  to roughly 1/201 and widens the reported null 95% band relative to a
+  larger-replicate run.
+- **Null under-mixing at small k.** The double-edge-swap null did not
+  always reach its full target swap count, especially at `k=500` (the
+  candidate universe's local density around a small edge set limits how
+  many valid swaps exist); the achieved swap fraction is recorded per
+  (strategy, k) in `tables/enrichment_null_summary.csv`
+  (`mean_swap_success_fraction`) rather than silently assumed to be 1.0.
+  Under-mixed nulls are *conservative* in one specific sense (they retain
+  more of the observed network's original structure than a fully mixed
+  null would), so an enrichment finding at small k should be read as a
+  lower bound on how distinguishable the strategy is from chance, not an
+  exact estimate.
+- **KnockTF is functional, not purely mechanistic, evidence.** A supported
+  KnockTF edge means "target changed significantly on TF knockdown," which
+  can reflect indirect/downstream cascade effects rather than direct
+  regulation -- this is the intended orthogonality with CollecTRI (see
+  `reports/methodological_research.md`, item 7), but it also means KnockTF
+  precision is not directly comparable in kind to CollecTRI precision, and
+  the two should be read side by side rather than pooled into one score.
+- **Matched-k comparison, not matched-content comparison.** Strategies are
+  compared at the same *count* of selected edges, not the same edges --
+  differences in precision at a given k can reflect genuinely different
+  edge sets as well as ranking quality, and the interpretation guardrails
+  in `reports/run_summary.md` state plainly whether any strategy actually
+  separated from the null band rather than assuming it must.

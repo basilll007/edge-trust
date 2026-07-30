@@ -1,0 +1,13 @@
+{
+  "source": "Harmonizome bulk mirror of KnockTF (TF knockdown/knockout differential expression)",
+  "url": "https://maayanlab.cloud/static/hdfs/harmonizome/data/knocktf/gene_attribute_edges.txt.gz",
+  "download_date": "2026-07-30T16:48:19",
+  "n_raw_rows": 108819,
+  "n_unique_pairs": 101886,
+  "n_tfs": 307,
+  "n_genes": 17964,
+  "saved_path": "F:\\edge-trust\\trustworthy_grn\\data\\external\\knocktf_edges.csv",
+  "sha256": "ffbada7eb7ddd80df3213bdab7ae1c49b4fe9d65bde2c8a28d495209ae60b5de",
+  "used_for": "held-out, exploratory biological-recovery evaluation (secondary, orthogonal to CollecTRI)",
+  "caveat": "Perturbational (knockdown/knockout) differential expression evidence captures both direct and indirect regulatory effects, unlike CollecTRI's literature-curated (largely direct) interactions -- it is 'orthogonal' in evidence type, not a stricter or weaker version of the same claim."
+}

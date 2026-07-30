@@ -42,8 +42,8 @@ from trustworthy_grn.sampling import (
     balanced_donor_sample,
     donor_subset,
     leave_one_donor_out_folds,
+    pooled_cell_subsample,
     resolve_balanced_n,
-    stratified_cell_subsample,
 )
 from trustworthy_grn.stability import (
     combine_stability_scores,
@@ -104,7 +104,14 @@ def main() -> None:
             algo_runs.append(edges)
             algo_ids.append(f"algo_seed{seed}")
 
-        # --- B. Cell-subsampling stability: donor-stratified 80% subsamples ---
+        # --- B. Cell-subsampling stability: donor-agnostic pooled 80% subsamples ---
+        # Cells from all donors are pooled and sampled without regard to donor
+        # identity (see trustworthy_grn.sampling.pooled_cell_subsample). This is
+        # required for Delta = S_cell - S_rep to isolate the effect of respecting
+        # donor identity during resampling (pseudoreplication sensitivity) --
+        # donor-stratified subsampling (equal fraction forced per donor) would
+        # not exercise that failure mode and was replaced after a correctness
+        # review; see reports/run_summary.md for the full account.
         cell_runs, cell_ids = [], []
         retained_donors = balanced.obs[donor_col].unique().tolist()
         for i in range(config["cell_subsample_runs"]):
@@ -114,7 +121,7 @@ def main() -> None:
                 cell_runs.append(pd.read_parquet(run_path))
                 cell_ids.append(f"cell_{i:02d}")
                 continue
-            idx = stratified_cell_subsample(balanced.obs, donor_col, config["cell_subsample_fraction"], seed)
+            idx = pooled_cell_subsample(balanced.obs, config["cell_subsample_fraction"], seed)
             sub = balanced[idx]
             expr = matrix_for(sub)
             edges = run_or_load(run_path, expr, genes, tfs, seed, top_k, client, logger, f"cell_subsample_{i:02d}")

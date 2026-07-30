@@ -24,6 +24,7 @@ CATEGORY_DIRS = {
     "data_manifests": "data/manifests",
     "results_baseline": "results/baseline",
     "results_stability": "results/stability",
+    "results_evaluation": "results/evaluation",
     "results_diagnostics": "results/diagnostics",
     "tables": "tables",
     "figures": "figures",

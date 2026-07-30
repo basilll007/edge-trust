@@ -1,0 +1,17 @@
+strategy,strategy_label,k,n_selected,n_evaluable,n_supported,n_contradicted,n_not_found,precision
+naive_importance,Naive GRNBoost2 importance,500,500,319,0,0,319,0.0
+naive_importance,Naive GRNBoost2 importance,1000,1000,688,1,0,687,0.0014534883720930232
+naive_importance,Naive GRNBoost2 importance,2500,2500,1817,6,2,1809,0.003302146395156852
+naive_importance,Naive GRNBoost2 importance,5000,5000,3738,13,7,3718,0.0034777956126270733
+s_cell,S_cell-ranked,500,500,367,2,1,364,0.005449591280653951
+s_cell,S_cell-ranked,1000,1000,729,3,1,725,0.00411522633744856
+s_cell,S_cell-ranked,2500,2500,1826,5,2,1819,0.002738225629791895
+s_cell,S_cell-ranked,5000,5000,3690,10,5,3675,0.0027100271002710027
+s_rep,S_rep-ranked,500,500,370,0,1,369,0.0
+s_rep,S_rep-ranked,1000,1000,729,2,3,724,0.0027434842249657062
+s_rep,S_rep-ranked,2500,2500,1845,8,3,1834,0.004336043360433604
+s_rep,S_rep-ranked,5000,5000,3703,14,4,3685,0.003780718336483932
+t_stab,T_stab-ranked,500,500,368,0,0,368,0.0
+t_stab,T_stab-ranked,1000,1000,717,2,2,713,0.002789400278940028
+t_stab,T_stab-ranked,2500,2500,1821,10,2,1809,0.0054914881933003845
+t_stab,T_stab-ranked,5000,5000,3684,13,4,3667,0.003528773072747014

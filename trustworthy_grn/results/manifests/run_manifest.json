@@ -133,9 +133,9 @@
     {
       "path": "results\\stability\\cell_subsampling\\run_00_seed1000.parquet",
       "category": "results_stability",
-      "size_bytes": 83506,
-      "sha256": "c304f45dc621dfee943c3196b262d422db1af6efd15152c0d2c0f8e195dbb880",
-      "created_at": "2026-07-30T12:31:01",
+      "size_bytes": 83649,
+      "sha256": "0d3eb6ed94ec69461e59f615d44e01594abd26728e4220a92c2b5abf8e19115e",
+      "created_at": "2026-07-30T16:17:47",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -143,9 +143,9 @@
     {
       "path": "results\\stability\\cell_subsampling\\run_01_seed1001.parquet",
       "category": "results_stability",
-      "size_bytes": 83733,
-      "sha256": "24da121083beb7e855bf2b9d3c8b78dc377899129189e25aaed90df94f5ad04a",
-      "created_at": "2026-07-30T12:33:53",
+      "size_bytes": 83339,
+      "sha256": "b148450ce30ef34ef42db2bb90b9cb7d096bdd68cbcad3c9c1c7ce48ac332163",
+      "created_at": "2026-07-30T16:20:46",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -153,9 +153,9 @@
     {
       "path": "results\\stability\\cell_subsampling\\run_02_seed1002.parquet",
       "category": "results_stability",
-      "size_bytes": 83514,
-      "sha256": "a225032994c85be7f5251f36184b4fc05372751e68ddc6851f709222e7944202",
-      "created_at": "2026-07-30T12:36:49",
+      "size_bytes": 83481,
+      "sha256": "5b82dbbf830afbf204463783856909beda1bce18b3a21f609f3391551c070160",
+      "created_at": "2026-07-30T16:23:37",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -163,9 +163,9 @@
     {
       "path": "results\\stability\\cell_subsampling\\run_03_seed1003.parquet",
       "category": "results_stability",
-      "size_bytes": 83351,
-      "sha256": "9b0803c854e2537102d3d25e3c7c7261d63c1dd9001c043f6a0c3720a74018cd",
-      "created_at": "2026-07-30T12:39:43",
+      "size_bytes": 83243,
+      "sha256": "907ce704e2448b7c36a1bbdacf45822c9d03606526a17fa9a34063c715707db2",
+      "created_at": "2026-07-30T16:26:31",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -173,9 +173,9 @@
     {
       "path": "results\\stability\\cell_subsampling\\run_04_seed1004.parquet",
       "category": "results_stability",
-      "size_bytes": 83116,
-      "sha256": "cee00147ccadfe17026eaeca09efd5687fb7eb683a6f66b8405016381f10e110",
-      "created_at": "2026-07-30T12:42:40",
+      "size_bytes": 83510,
+      "sha256": "53a63d4572885097bbd477bc12aebf48f376a892e2e20685d938786c046eb1be",
+      "created_at": "2026-07-30T16:29:36",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -183,9 +183,9 @@
     {
       "path": "results\\stability\\cell_subsampling\\run_05_seed1005.parquet",
       "category": "results_stability",
-      "size_bytes": 83349,
-      "sha256": "95c88f4ccfc25a2d7e2a40a537fcb1b9c7ef4e69d4f501db85a1972836cd11ae",
-      "created_at": "2026-07-30T12:45:33",
+      "size_bytes": 83415,
+      "sha256": "13e678b11bb00658c3f7563b6ba9ac6be8ab3d87b1189f50e1b71cb8b454e1d9",
+      "created_at": "2026-07-30T16:32:29",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -193,9 +193,9 @@
     {
       "path": "results\\stability\\cell_subsampling\\run_06_seed1006.parquet",
       "category": "results_stability",
-      "size_bytes": 83275,
-      "sha256": "dd12adada9880792e91c885e89f5f101365176172358569808c14f3c74eb904e",
-      "created_at": "2026-07-30T12:48:26",
+      "size_bytes": 83439,
+      "sha256": "9ac056d0926bee3999c028399d16cf96dee1ef040f505f83beaeb9a3f331ea3f",
+      "created_at": "2026-07-30T16:35:24",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -203,9 +203,9 @@
     {
       "path": "results\\stability\\cell_subsampling\\run_07_seed1007.parquet",
       "category": "results_stability",
-      "size_bytes": 83403,
-      "sha256": "edbdde1c0224e51964e8a667227b85f3fcd627298a9e949c326fa66df5e1d05a",
-      "created_at": "2026-07-30T12:51:18",
+      "size_bytes": 83266,
+      "sha256": "769b1b3af325c6778d4bf789279288627dd6b5ce98010e038a37b9bea3bd6ccb",
+      "created_at": "2026-07-30T16:38:16",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -213,9 +213,9 @@
     {
       "path": "results\\stability\\cell_subsampling\\run_08_seed1008.parquet",
       "category": "results_stability",
-      "size_bytes": 83307,
-      "sha256": "ddf4d8c11e4a4f31b1c372c52ae23d49bf9db48a524afc618840d79e7d1ca71e",
-      "created_at": "2026-07-30T12:54:13",
+      "size_bytes": 83050,
+      "sha256": "42755c4ea34ee5ded9092fbff2d374b4d9743ce755c7a938601950e2341b709d",
+      "created_at": "2026-07-30T16:41:17",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -223,9 +223,9 @@
     {
       "path": "results\\stability\\cell_subsampling\\run_09_seed1009.parquet",
       "category": "results_stability",
-      "size_bytes": 83208,
-      "sha256": "2f57db74b1b4c1bb398e4c7a609aaa4258bbb16fe7eee69be19747353b7d9994",
-      "created_at": "2026-07-30T12:57:02",
+      "size_bytes": 83459,
+      "sha256": "3f16c2fe0bef3e6ca188a3ff3414b20f606bc25a400b94912cf5a6f345a34745",
+      "created_at": "2026-07-30T16:44:20",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -513,9 +513,9 @@
     {
       "path": "results\\stability\\edge_stability.csv.gz",
       "category": "results_stability",
-      "size_bytes": 1855654,
-      "sha256": "16738dc662ffd506e7b220500d7d4ec07cfddc6e6598b134c079bd36dd8babd3",
-      "created_at": "2026-07-30T14:31:18",
+      "size_bytes": 1858133,
+      "sha256": "5c5e0346cfdec867d590055afd8496d2908e40369ece836ce34f201db86259d3",
+      "created_at": "2026-07-30T16:45:29",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -523,9 +523,9 @@
     {
       "path": "results\\stability\\edge_stability.parquet",
       "category": "results_stability",
-      "size_bytes": 1711675,
-      "sha256": "431496d3ebff1ad7e82f1a0db1abd981dfd574db4644ddcdae81200d5fbf9b3f",
-      "created_at": "2026-07-30T14:31:17",
+      "size_bytes": 1713165,
+      "sha256": "95f2cf7d4b08d289605f3eff408118c456a6b1b0fe2331690b8f4c7edfef77c2",
+      "created_at": "2026-07-30T16:45:28",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -613,9 +613,9 @@
     {
       "path": "tables\\high_delta_edges.csv",
       "category": "tables",
-      "size_bytes": 426071,
-      "sha256": "164fd9c28fcb2c3e19042957dd74a575c3b3559a6bffd3a0a3def0a1feb37bc0",
-      "created_at": "2026-07-30T14:33:18",
+      "size_bytes": 415615,
+      "sha256": "be93499f75bb65687f3e871315ca8b470088950d2afeb39c4172a53ae54e8647",
+      "created_at": "2026-07-30T16:47:36",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -623,9 +623,9 @@
     {
       "path": "tables\\high_joint_stability_edges.csv",
       "category": "tables",
-      "size_bytes": 58073,
-      "sha256": "0dd16a5ae6a7e434e95681310f128c56e90b62560619fc2713519cab9a18248c",
-      "created_at": "2026-07-30T14:33:18",
+      "size_bytes": 63231,
+      "sha256": "f3c90f4596d5f7df4db1ac7f8157c252d63cbf0534487de4947a08f164262b26",
+      "created_at": "2026-07-30T16:47:36",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -684,8 +684,8 @@
       "path": "tables\\stability_summary.csv",
       "category": "tables",
       "size_bytes": 449,
-      "sha256": "d7b5f6eff7c0001c27408c3d78b689f7ed8dd5bdd4b7f50239006012fd59d3da",
-      "created_at": "2026-07-30T14:33:18",
+      "sha256": "51160fa11b465ad338fe6b9f5a261eff7aaa22ded4dde3cbe0fc773dfc7a411f",
+      "created_at": "2026-07-30T16:47:36",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -943,9 +943,9 @@
     {
       "path": "figures\\stability\\delta_distribution.pdf",
       "category": "figures",
-      "size_bytes": 14466,
-      "sha256": "2d22eb99a3ea106cc5ee5e240c5f8158fdc420c555deaf7c70744e8ed3e2c64d",
-      "created_at": "2026-07-30T14:33:57",
+      "size_bytes": 14435,
+      "sha256": "b905d28b33fa8a955c7fca17959644144946086c04b1cfc224055cbba5e67069",
+      "created_at": "2026-07-30T16:47:54",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -953,9 +953,9 @@
     {
       "path": "figures\\stability\\delta_distribution.png",
       "category": "figures",
-      "size_bytes": 33419,
-      "sha256": "e20589fcf8c39eadca996111450e3d836adac4aaaa6ab2b34e850fad83f75746",
-      "created_at": "2026-07-30T14:33:57",
+      "size_bytes": 32994,
+      "sha256": "ec57f95b0a3175d04ed548b4eab89754cc5548c07e657b558abba5c27b130283",
+      "created_at": "2026-07-30T16:47:54",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -963,9 +963,9 @@
     {
       "path": "figures\\stability\\recurrent_edges_by_threshold.pdf",
       "category": "figures",
-      "size_bytes": 16139,
-      "sha256": "026eadd881d449e4a4f18ec46137c357b5da32589c1bb8e9fd1a7c825e2f803b",
-      "created_at": "2026-07-30T14:33:58",
+      "size_bytes": 16132,
+      "sha256": "267bffcd88903f53fc1574c4433f7c7f266c4ba5facb9a005eff5632fc5306f4",
+      "created_at": "2026-07-30T16:47:56",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -973,9 +973,9 @@
     {
       "path": "figures\\stability\\recurrent_edges_by_threshold.png",
       "category": "figures",
-      "size_bytes": 75304,
-      "sha256": "460740827a3eff7943fcdab6cc746a886146b9bfb08793d8e70d9109c8c73859",
-      "created_at": "2026-07-30T14:33:58",
+      "size_bytes": 75369,
+      "sha256": "1b12056a7ff1aa3ddfedaa927a76d778c7323709c028a2fd8c40f9b76c56652f",
+      "created_at": "2026-07-30T16:47:56",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -983,9 +983,9 @@
     {
       "path": "figures\\stability\\s_algo_vs_s_cell.pdf",
       "category": "figures",
-      "size_bytes": 78337,
-      "sha256": "ea5f675345a947a08dd18e87a920618f3dd5fa4c5621c285e8fabd061d92e3d1",
-      "created_at": "2026-07-30T14:33:58",
+      "size_bytes": 78600,
+      "sha256": "376ab1e766406d51f1cf69ee2aa74c86383eec101ce3873f9a491e28b3b122b4",
+      "created_at": "2026-07-30T16:47:55",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -993,9 +993,9 @@
     {
       "path": "figures\\stability\\s_algo_vs_s_cell.png",
       "category": "figures",
-      "size_bytes": 60035,
-      "sha256": "8c137297dc316a4c7026f72251bf607476d8356f439ee448f2eca2d339c6fb51",
-      "created_at": "2026-07-30T14:33:57",
+      "size_bytes": 60829,
+      "sha256": "45a5b2ed900248309df35a45faa6a2050d5cc35516deb1a34d01fb34c06d9755",
+      "created_at": "2026-07-30T16:47:55",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -1003,9 +1003,9 @@
     {
       "path": "figures\\stability\\s_cell_vs_s_rep.pdf",
       "category": "figures",
-      "size_bytes": 125577,
-      "sha256": "d2f63a82130cc7f9dd2ef33d097989eb0339b02b97f1f4ad78ed9bbe9a73bc45",
-      "created_at": "2026-07-30T14:33:56",
+      "size_bytes": 125029,
+      "sha256": "ae79841e572e51ad8da803cd406832195c80da07287388b8719fd43916966406",
+      "created_at": "2026-07-30T16:47:54",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -1013,9 +1013,9 @@
     {
       "path": "figures\\stability\\s_cell_vs_s_rep.png",
       "category": "figures",
-      "size_bytes": 92939,
-      "sha256": "491bbf3a3ccb8fc1cd8eef2f1e620338db634309d0b84cbfb245b502c872171b",
-      "created_at": "2026-07-30T14:33:55",
+      "size_bytes": 90883,
+      "sha256": "ebbf1ee4508651eb529501ebf0732a5017c95bc395bbe9a4bb78e62e1fb8b80c",
+      "created_at": "2026-07-30T16:47:53",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -1023,9 +1023,9 @@
     {
       "path": "figures\\stability\\stability_scheme_comparison.pdf",
       "category": "figures",
-      "size_bytes": 32764,
-      "sha256": "f938d7ffb565a83d75ef9a3927ec71f67b52dd6b72207b8afe53aaade6534bb3",
-      "created_at": "2026-07-30T14:33:59",
+      "size_bytes": 32739,
+      "sha256": "683de464e10f6afc1d8af0a115e8ad2eedae8afed1a5bf9b3d31dd55afe85237",
+      "created_at": "2026-07-30T16:47:56",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -1033,9 +1033,9 @@
     {
       "path": "figures\\stability\\stability_scheme_comparison.png",
       "category": "figures",
-      "size_bytes": 40557,
-      "sha256": "b31f74d6b93e0035b4a2903a62c6ad25137c013f944d46187b0548418ba6f5f9",
-      "created_at": "2026-07-30T14:33:58",
+      "size_bytes": 40694,
+      "sha256": "e8e86e4962b089506003168578129b8d3be94ded7761cfffe2f7656149b115da",
+      "created_at": "2026-07-30T16:47:56",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -1043,9 +1043,9 @@
     {
       "path": "figures\\stability\\trusted_subnetwork.pdf",
       "category": "figures",
-      "size_bytes": 21399,
-      "sha256": "d27772f432511ed48707677f748bb2b17cd10eb6e728b9d7e9ee6f5ed0d39fdc",
-      "created_at": "2026-07-30T14:34:00",
+      "size_bytes": 21443,
+      "sha256": "34db75a76a839316177592d0f7cfbf6d01472517f3b16cc7da0c189238f6d235",
+      "created_at": "2026-07-30T16:47:57",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -1053,9 +1053,9 @@
     {
       "path": "figures\\stability\\trusted_subnetwork.png",
       "category": "figures",
-      "size_bytes": 132423,
-      "sha256": "0b23017c53e0e31361554b02babee4d836cd438ea3b420d81f01b01e09a93796",
-      "created_at": "2026-07-30T14:34:00",
+      "size_bytes": 126535,
+      "sha256": "caa232fb03246cecae90d8da09bbbf8d559123d0977036c39c3eefe01c53e5a5",
+      "created_at": "2026-07-30T16:47:57",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -1084,8 +1084,8 @@
       "path": "reports\\initial_analysis.md",
       "category": "reports",
       "size_bytes": 5764,
-      "sha256": "5dbea73a30ccc43f3265aee91dadcd0a34313aaac699d1a082c512406d4bd6b2",
-      "created_at": "2026-07-30T14:34:00",
+      "sha256": "a2cbc8963c1a1d13836ad8103f03bef6830e9f421abbd0d1afcc3493210ec3bc",
+      "created_at": "2026-07-30T16:47:57",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -1093,9 +1093,9 @@
     {
       "path": "reports\\limitations.md",
       "category": "reports",
-      "size_bytes": 4954,
-      "sha256": "6a40b24e179b12a4c5d90f3285c80a0ee19564cca3c30b00bc275944ed22ef97",
-      "created_at": "2026-07-30T12:13:24",
+      "size_bytes": 7399,
+      "sha256": "43b85f028f9e36368955f0d3960d0f2936d3b09ebc761bb07fb3f8808ea26686",
+      "created_at": "2026-07-30T16:31:26",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -1103,9 +1103,9 @@
     {
       "path": "reports\\methodological_research.md",
       "category": "reports",
-      "size_bytes": 12502,
-      "sha256": "833880da6c1360e00f521105e52c8dd801093be2ffcbb49964a6fdd2ee171485",
-      "created_at": "2026-07-30T12:11:54",
+      "size_bytes": 14413,
+      "sha256": "45568331351f214c161a56cf51b180e2ca1ba4ea681c42fa1a15f1f20b3a4bec",
+      "created_at": "2026-07-30T16:30:27",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
@@ -1125,7 +1125,7 @@
       "category": "environment",
       "size_bytes": 4228,
       "sha256": "d2352f02a2395dbb8acb820dbad084035d0fc18fcf2e2b2fa7924f843f3a5573",
-      "created_at": "2026-07-30T14:36:55",
+      "created_at": "2026-07-30T18:00:33",
       "producing_script": "bootstrap",
       "config_snapshot": null,
       "status": "ok"
@@ -1133,13 +1133,143 @@
     {
       "path": "reports\\run_summary.md",
       "category": "reports",
-      "size_bytes": 9614,
-      "sha256": "6bee8ffe81a443211b69ce519c62083ecefb635dffc215c4aaf1213ffdcee283",
-      "created_at": "2026-07-30T14:35:56",
+      "size_bytes": 17730,
+      "sha256": "20c42f94bdb6a936ccbd06a59ba60c9dd256f470795c6161768d80fa37837621",
+      "created_at": "2026-07-30T18:00:00",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "data\\external\\collectri_human.csv",
+      "category": "data_external",
+      "size_bytes": 2457362,
+      "sha256": "b7943544db28630a15f3607dec514fef8fda7f46de5584fe04749073b01bd169",
+      "created_at": "2026-07-30T16:48:17",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "data\\external\\knocktf_edges.csv",
+      "category": "data_external",
+      "size_bytes": 3417750,
+      "sha256": "ffbada7eb7ddd80df3213bdab7ae1c49b4fe9d65bde2c8a28d495209ae60b5de",
+      "created_at": "2026-07-30T16:48:19",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "data\\manifests\\collectri_manifest.json",
+      "category": "data_manifests",
+      "size_bytes": 507,
+      "sha256": "8b49480ba03eaf80cec47b445a4d14f989aca37be0265f3b4c16d6e8ba727f64",
+      "created_at": "2026-07-30T16:48:17",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "data\\manifests\\knocktf_manifest.json",
+      "category": "data_manifests",
+      "size_bytes": 902,
+      "sha256": "74be7a693ed50c04bf088b1085808833ef2fde014cb4afaf7a0acc79a9206cb1",
+      "created_at": "2026-07-30T16:48:19",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "results\\evaluation\\edge_support.parquet",
+      "category": "results_evaluation",
+      "size_bytes": 174267,
+      "sha256": "b44c43c3db4c51f8cca8da695f6e07742e69a411e9fb161f0a162a39a85239e2",
+      "created_at": "2026-07-30T16:48:19",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\enrichment_null_summary.csv",
+      "category": "tables",
+      "size_bytes": 3106,
+      "sha256": "ba938c7977ae6ff106b1fe479fa80dd03f59b9b6f6275adc86dafb1c30c60356",
+      "created_at": "2026-07-30T17:56:05",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\enrichment_null_summary_knocktf_supplementary.csv",
+      "category": "tables",
+      "size_bytes": 3024,
+      "sha256": "debc7558ebe3ec2e5ce0c13705c398c1fe914c9cbad3a248bb84486859d26561",
+      "created_at": "2026-07-30T17:56:05",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\selection_comparison.csv",
+      "category": "tables",
+      "size_bytes": 1195,
+      "sha256": "e127399317ea56c89e25e09de157fa2c39e3b384d87eb65c686f6404dc6d90ac",
+      "created_at": "2026-07-30T17:56:05",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "tables\\selection_comparison_knocktf_supplementary.csv",
+      "category": "tables",
+      "size_bytes": 1189,
+      "sha256": "7025c1c7151ce5c98864c306d67ba055fccc2df51d1d335a45fd71dd4a866e62",
+      "created_at": "2026-07-30T17:56:05",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\evaluation\\precision_vs_k.pdf",
+      "category": "figures",
+      "size_bytes": 20777,
+      "sha256": "da86d7f20cfc30979ca7a576fcd372aab6771a2178935933e065e4f02dfe333c",
+      "created_at": "2026-07-30T17:56:05",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\evaluation\\precision_vs_k.png",
+      "category": "figures",
+      "size_bytes": 163538,
+      "sha256": "a4dc1981cd7bd4565602dd8acc0ca6fe22c17a9981d85cdbd4fec32efb82b910",
+      "created_at": "2026-07-30T17:56:05",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\evaluation\\precision_vs_k_knocktf_supplementary.pdf",
+      "category": "figures",
+      "size_bytes": 21791,
+      "sha256": "515534909b6301a9f338e741c4fd81a3d31f94ee72ccd0201e7f316c700fed27",
+      "created_at": "2026-07-30T17:56:06",
+      "producing_script": "various (see logs/)",
+      "config_snapshot": null,
+      "status": "ok"
+    },
+    {
+      "path": "figures\\evaluation\\precision_vs_k_knocktf_supplementary.png",
+      "category": "figures",
+      "size_bytes": 165057,
+      "sha256": "ac7ea6c0ad0fe5bdbe156ecb3c0a66b67ff633d4d08baf0236d16bd92c0dcc41",
+      "created_at": "2026-07-30T17:56:05",
       "producing_script": "various (see logs/)",
       "config_snapshot": null,
       "status": "ok"
     }
   ],
-  "updated_at": "2026-07-30T14:36:56"
+  "updated_at": "2026-07-30T18:00:35"
 }

@@ -73,9 +73,12 @@ def stratified_cell_subsample(
 ) -> np.ndarray:
     """Sample ``fraction`` of cells from *every* donor (donor-stratified subsampling).
 
-    This models random cell subsampling while keeping donor composition
-    fixed -- it is NOT donor-aware resampling and must not be described as
-    testing donor generalization.
+    NOTE: this forces every donor to contribute exactly ``fraction`` of its
+    own cells to every run, so per-donor representation never varies across
+    runs. That is a *donor-aware-by-construction* form of cell resampling
+    and is NOT used for S_cell in this project (see :func:`pooled_cell_subsample`
+    and the correctness note there) -- it is kept here as a tested utility
+    and an illustrative contrast, not as the pilot's cell-subsampling scheme.
     """
     if not 0 < fraction <= 1:
         raise ValueError(f"fraction must be in (0, 1], got {fraction}")
@@ -89,6 +92,36 @@ def stratified_cell_subsample(
     result = np.concatenate(selected)
     rng.shuffle(result)
     return result
+
+
+def pooled_cell_subsample(
+    obs: pd.DataFrame,
+    fraction: float,
+    seed: int,
+) -> np.ndarray:
+    """Sample ``fraction`` of cells from the whole population, donor identity ignored.
+
+    This is the cell-subsampling scheme used for ``S_cell`` in this project.
+    Cells from every donor are pooled into a single population and a simple
+    random sample is drawn from that pool -- donor labels play no role in
+    which cells are chosen, so a donor contributing disproportionately many
+    cells to the balanced/unbalanced population can by chance be over- or
+    under-represented in any given draw. That is the intended contrast with
+    :func:`stratified_cell_subsample` (which forces equal per-donor
+    representation) and with the donor-aware schemes in this module (which
+    resample/withhold whole donors): S_cell is meant to model the common,
+    naive practice of treating every cell as an independent unit regardless
+    of which biological donor it came from, so that Delta = S_cell - S_rep
+    isolates the effect of respecting donor identity during resampling
+    (pseudoreplication sensitivity), rather than mixing in an unrelated
+    "did we preserve donor proportions" effect.
+    """
+    if not 0 < fraction <= 1:
+        raise ValueError(f"fraction must be in (0, 1], got {fraction}")
+    rng = np.random.default_rng(seed)
+    idx_all = obs.index.to_numpy()
+    n = max(1, int(round(len(idx_all) * fraction)))
+    return rng.choice(idx_all, size=n, replace=False)
 
 
 def donor_subset(

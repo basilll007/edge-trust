@@ -14,7 +14,9 @@ remain stable once resampling respects donor identity (leave-one-donor-out
 and repeated donor-subset resampling). For each edge `e` we compute:
 
 - `S_algo(e)` -- selection frequency across identical-data, different-seed runs.
-- `S_cell(e)` -- selection frequency across donor-stratified random cell-subsample runs.
+- `S_cell(e)` -- selection frequency across donor-agnostic pooled random
+  cell-subsample runs (all donors' cells pooled together; sampling does not
+  respect donor identity, so a donor can be over/under-represented by chance).
 - `S_rep(e)` -- selection frequency across donor-aware (leave-one-out + donor-subset) runs.
 - `Delta(e) = S_cell(e) - S_rep(e)` -- high positive values flag edges that look
   stable under cell subsampling but are fragile once donor identity is respected.
@@ -67,7 +69,7 @@ GRNBoost2 synthetic smoke test.
 bash scripts/run_all.sh
 ```
 
-Runs all 9 pipeline stages in order, stopping on the first unrecoverable
+Runs all 10 pipeline stages in order, stopping on the first unrecoverable
 error while preserving already-completed checkpoints (every stage's outputs
 are written before the next stage starts, and most stages skip
 already-computed artifacts on re-run).
@@ -80,13 +82,15 @@ data/         raw (immutable) / interim / processed / external (TF list) / manif
 references/   sources.bib, source_manifest.csv, methodological_notes.md
 src/trustworthy_grn/   reusable library code (config, io, metadata, preprocessing,
                         sampling, grn, stability, evaluation, plotting, manifests)
-scripts/      00..08 numbered pipeline stages + bootstrap/run_all launchers
+scripts/      00..09 numbered pipeline stages (09 runs after 07, before 08's
+              manifest build) + bootstrap/run_all launchers
 notebooks/    exploratory review only -- not the analysis implementation
-tests/        pytest unit tests for metadata/sampling/stability/GRN-schema logic
+tests/        pytest unit tests for metadata/sampling/stability/GRN-schema/evaluation logic
 logs/         timestamped per-run logs + environment_repair.log
-results/      baseline/, stability/{algorithmic,cell_subsampling,donor_aware}/, diagnostics/, manifests/
+results/      baseline/, stability/{algorithmic,cell_subsampling,donor_aware}/,
+              evaluation/ (held-out biological-recovery), diagnostics/, manifests/
 tables/       all CSV summary tables
-figures/      qc/, metadata/, baseline/, stability/ (PNG + PDF pairs)
+figures/      qc/, metadata/, baseline/, stability/, evaluation/ (PNG + PDF pairs)
 reports/      environment_report, data_audit, population_selection, methodological_research,
               initial_analysis, run_summary, limitations
 ```
@@ -118,22 +122,42 @@ full recomputation.
 - `results/baseline/grnboost2_baseline.{parquet,csv.gz}`
 - `results/stability/edge_stability.{parquet,csv.gz}` plus every individual run's edge set
 - `tables/stability_summary.csv`, `tables/high_delta_edges.csv`, `tables/high_joint_stability_edges.csv`
-- Figures under `figures/{qc,metadata,baseline,stability}/` as PNG+PDF pairs
+- `results/evaluation/edge_support.parquet` -- every selected edge tagged against
+  CollecTRI (and KnockTF, if feasible) as supported/contradicted/not_found/unevaluable
+- `tables/selection_comparison.csv`, `tables/enrichment_null_summary.csv`
+  (+ `*_knocktf_supplementary.csv` variants if KnockTF was available)
+- Figures under `figures/{qc,metadata,baseline,stability,evaluation}/` as PNG+PDF pairs
 - `results/manifests/run_manifest.json` -- checksum + provenance for every artifact
 
 ## 9. Interpretation cautions
 
 - GRNBoost2 importance is **unsigned** and **not a causal effect size** --
   never interpreted as activation/repression or as mechanism.
-- `S_cell` measures stability under **cell subsampling with donors kept
-  mixed**, not donor generalization. Only `S_rep` (and by extension
-  `T_stab`) speaks to donor generalization.
+- `S_cell` measures stability under **donor-agnostic pooled cell
+  subsampling** -- cells from every donor are pooled together and sampled
+  as one population, with no per-donor stratification, so donor
+  representation can vary by chance across runs. This is deliberate: it is
+  what makes `Delta = S_cell - S_rep` isolate the effect of respecting
+  donor identity during resampling (pseudoreplication sensitivity) rather
+  than some other effect. `S_cell` does not by itself speak to donor
+  generalization -- only `S_rep` (and by extension `T_stab`) does.
 - A high-`Delta` edge (`S_cell` high, `S_rep` low) is flagged as
   **pseudoreplication-sensitive / donor-fragile**, never declared "false."
-- CollecTRI annotations (`supported` / `not_found_in_reference` /
-  `unevaluable`) are exploratory only and never folded into `T_stab`.
-  Absence from CollecTRI is not evidence an edge is false (see
-  `reports/methodological_research.md`, item 8).
+- Reference annotations (`supported` / `contradicted` / `not_found_in_reference` /
+  `unevaluable`, against CollecTRI and, if feasible, KnockTF) are exploratory
+  / held-out-evaluation only and never folded into `T_stab`. Absence from a
+  reference is not evidence an edge is false; `contradicted` is a narrower,
+  weaker claim than "false" -- it means only the *reverse* pair has
+  directional support in that reference, not that the forward edge was
+  specifically tested and refuted (see `reports/methodological_research.md`, item 8).
+- The held-out evaluation (`scripts/09_held_out_evaluation.py`) compares
+  precision (supported / evaluable) across selection strategies at matched
+  `k`, against a degree-preserving null (configuration-model-style double
+  edge swaps on the baseline candidate universe). With only 8 donors and
+  overlapping leave-one-donor-out folds, all numbers there are descriptive,
+  not formal confidence intervals -- and a null-consistent result (no
+  strategy beats the null band) is a legitimate, reportable outcome, not a
+  failure to be fixed by re-tuning `k` or thresholds.
 - UMAP plots are visualization only and are never used as evidence for or
   against a regulatory edge.
 - With only 8 donors, and leave-one-donor-out folds overlapping in 6 of 8

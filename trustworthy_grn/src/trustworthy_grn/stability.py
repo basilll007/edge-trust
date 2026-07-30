@@ -2,7 +2,7 @@
 
 Definitions (see reports/methodological_research.md for justification):
   S_algo(e)  -- selection frequency across identical-data, different-seed runs.
-  S_cell(e)  -- selection frequency across donor-stratified random cell-subsample runs.
+  S_cell(e)  -- selection frequency across donor-agnostic pooled random cell-subsample runs.
   S_rep(e)   -- selection frequency across donor-aware runs (leave-one-out + donor subsets).
   Delta(e)   = S_cell(e) - S_rep(e)
   T_stab(e)  = min(S_cell(e), S_rep(e))
